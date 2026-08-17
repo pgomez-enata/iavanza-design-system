@@ -438,16 +438,24 @@ def manifiestos(destino, repo, autor, version):
         "name": "enlata",
         "description": "Sistemas de diseño y herramientas de la Fundación Enlata.",
         "owner": {"name": autor, "url": f"https://github.com/{repo.split('/')[0]}"},
-        # ⚠️ La fuente apunta al PROPIO repo por su nombre de GitHub, no con una ruta relativa.
-        # El repo es a la vez el mercado y el plugin: el sistema vive en la raíz para que se
-        # pueda leer en GitHub y para que un `git clone` a ~/.claude/skills/ lo cargue tal cual.
-        # La ruta relativa a la raíz («./») sería lo natural, pero la documentación sólo
-        # muestra rutas a subcarpetas, y `claude plugin validate` NO comprueba que la fuente
-        # resuelva —lo probé con una carpeta inexistente y pasó igual—, así que apostar a una
-        # forma sin documentar significaría descubrir el fallo cuando alguien intente instalarlo.
+        # ⚠️ LA FUENTE ES «./», LA RUTA RELATIVA A LA RAÍZ DEL MERCADO. Este repo es a la vez
+        # el mercado y el plugin: el sistema vive en la raíz para que se lea en GitHub y para
+        # que un `git clone` a ~/.claude/skills/ lo cargue tal cual.
+        #
+        # Antes era `{"source": "github", "repo": repo}` —la forma documentada— por miedo a
+        # apostar a una sin documentar. El 17-ago-2026 se probó la instalación de verdad y esa
+        # forma **NO INSTALA**: `claude plugin marketplace add` detecta que no hay SSH y cae a
+        # HTTPS, pero `claude plugin install` intenta clonar por SSH y NO cae, así que revienta
+        # con «No ED25519 host key is known for github.com». En una máquina sin clave SSH para
+        # GitHub —la de Piero, y la de cualquiera que sólo use HTTPS— el plugin no se puede
+        # instalar. Con «./» instala: el plugin se copia del clon que el mercado ya hizo, sin
+        # segunda clonación y sin red.
+        #
+        # Y confirma la lección de agosto por el otro lado: `claude plugin validate` daba
+        # «✔ Validation passed» con la forma que no instala. Validar no es instalar.
         "plugins": [{
             "name": "iavanza",
-            "source": {"source": "github", "repo": repo},
+            "source": "./",
             "description": plugin["description"],
             "version": version,
             "category": "design",
@@ -716,12 +724,30 @@ def main():
     #     salen con el dato real y el saneo sólo arregla tokens.json.
     manifiestos(destino, a.repo, a.autor, version)
     skill_md(destino, a.repo)
-    readme(destino, a.repo, len([f for f in destino.rglob('*') if f.is_file()]))
+    # El número se escribe más abajo, cuando ya es cierto. Aquí va un 0 a propósito.
+    readme(destino, a.repo, 0)
     sanear(destino)
     regenerar(destino)
     caras(destino)
     puerta(destino, personas_del_taller())
-    contar(destino, n)
+    n_final, _ = contar(destino, n)
+
+    # ⚠️ LA CIFRA DEL README SE ESCRIBE AQUÍ, y no en `readme()`, por dos motivos medidos:
+    #   · `readme()` corre ANTES de `regenerar` —tiene que ser antes de `sanear`, o se publica
+    #     sin sanear, que es la fuga del 9-ago con `SKILL.md`—, así que allí cuenta el paquete a
+    #     medio armar: decía 554 con 600 ficheros dentro.
+    #   · y su `rglob` contaba además los objetos internos de `.git`, que crecen solos: 1155 el
+    #     9-ago y 1209 el 17-ago sin haber añadido un solo fichero.
+    # El único instante en que el número es cierto es después de `contar`. Se sustituye SÓLO el
+    # número, así que este paso no puede introducir nada que el saneo no haya visto ya.
+    rm = destino / "README.md"
+    txt, k = re.subn(r"^\d+ ficheros · generado", f"{n_final} ficheros · generado",
+                     rm.read_text(encoding="utf-8"), flags=re.M)
+    if k != 1:
+        raise SystemExit(f"No pude escribir la cuenta en el README: {k} coincidencias, "
+                         f"esperaba 1. Si cambió el texto de `readme()`, ajusta este patrón.")
+    rm.write_text(txt, encoding="utf-8")
+    log(f"README: {n_final} ficheros (la cifra real, escrita al final)")
 
     print(f"\n\033[1m╭─ listo, y sin publicar\033[0m")
     print(f"│  {destino}")

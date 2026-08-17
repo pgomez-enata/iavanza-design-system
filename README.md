@@ -74,4 +74,4 @@ en `fuentes/`.
 
 ---
 
-1155 ficheros · generado con `python3 empaquetar.py` desde el taller.
+600 ficheros · generado con `python3 empaquetar.py` desde el taller.
