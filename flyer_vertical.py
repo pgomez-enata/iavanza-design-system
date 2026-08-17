@@ -38,7 +38,7 @@ from pathlib import Path
 import auditoria
 from entorno import exige
 from piezas import (Pildora, Banner, envolver, inline, repartir, equilibrar, zona_segura,
-                    silueta_rayo, silueta_borde, PRIM, ROLE, XBOLD, BOLD)
+                    silueta_rayo, silueta_borde, destino_svg, rotulo, PRIM, ROLE, XBOLD, BOLD)
 from flyer import _imagen
 
 RAIZ = Path(__file__).resolve().parent
@@ -903,23 +903,16 @@ def main():
 
     a.aliados = [s.strip() for s in a.aliados.split(",") if s.strip()]
     W, H = FORMATOS[a.formato]
-    dest = Path(a.salida or f"_salida/flyer-{a.formato}.svg")
-    if not dest.is_absolute():
-        dest = RAIZ / dest
+    dest = destino_svg(a.salida, f"_salida/flyer-{a.formato}.svg", RAIZ)
 
-    def rotulo(p):
-        try:
-            return p.relative_to(RAIZ)
-        except ValueError:
-            return p
 
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(construir(a, W, H, a.formato), encoding="utf-8")
-    print(f"✓ {rotulo(dest)}  ({dest.stat().st_size//1024} KB, {W}×{H})")
+    print(f"✓ {rotulo(dest, RAIZ)}  ({dest.stat().st_size//1024} KB, {W}×{H})")
     if a.png:
         png = dest.with_suffix(".png")
         subprocess.run(["rsvg-convert", str(dest), "-w", str(W), "-o", str(png)], check=True)
-        print(f"✓ {rotulo(png)}")
+        print(f"✓ {rotulo(png, RAIZ)}")
 
     auditoria.desde_generador([dest], f"flyer de evento de IAvanza en vertical "
                                       f"({a.formato}, {W}x{H}), con foto del ponente")

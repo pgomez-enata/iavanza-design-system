@@ -35,7 +35,8 @@ import argparse, csv, hashlib, re, subprocess, sys, unicodedata
 from pathlib import Path
 import auditoria
 from entorno import exige
-from piezas import Pildora, envolver, inline, repartir, XBOLD, BOLD, REGULAR, PRIM, ROLE, RAIZ, TOK
+from piezas import (Pildora, envolver, inline, repartir, rotulo,
+                    XBOLD, BOLD, REGULAR, PRIM, ROLE, RAIZ, TOK)
 
 # A4 horizontal en puntos (lo que espera una imprenta)
 W, H     = 841.89, 595.28
@@ -271,10 +272,10 @@ def main():
         destino = out / f"TODOS-{slug(a.evento)}.pdf"
         with destino.open("wb") as fh:
             wr.write(fh)
-        print(f"\n✓ {len(pdfs)} certificados en {out.relative_to(RAIZ)}/")
-        print(f"✓ unido: {destino.relative_to(RAIZ)}")
+        print(f"\n✓ {len(pdfs)} certificados en {rotulo(out, RAIZ)}/")
+        print(f"✓ unido: {rotulo(destino, RAIZ)}")
     else:
-        print(f"\n✓ {len(nombres)} en {out.relative_to(RAIZ)}/")
+        print(f"\n✓ {len(nombres)} en {rotulo(out, RAIZ)}/")
 
 
 if __name__ == "__main__":

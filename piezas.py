@@ -547,3 +547,51 @@ def cubrir(ruta, x, y, w, h, foco=(0.5, 0.42), uid="cub"):
     cuerpo = (f'<g clip-path="url(#{uid})"><image href="{imagen(ruta)}" x="{fx:.1f}" y="{fy:.1f}" '
               f'width="{fw:.1f}" height="{fh:.1f}" preserveAspectRatio="none"/></g>')
     return defs, cuerpo, (fx, fy, esc)
+
+
+def destino_svg(salida, por_defecto, raiz):
+    """Resuelve `--salida`, que puede venir como FICHERO o como CARPETA.
+
+    ⚠️ POR QUÉ EXISTE. En el sistema hay dos convenciones para `--salida` y no estaban
+    conciliadas: `presentacion.py`, `carrusel.py`, `certificado.py`, `postevento.py` y
+    `firma.py` la toman como CARPETA, y los dos de flyer la tomaban como FICHERO. Pasarle una
+    carpeta a `flyer.py` no daba un mensaje: daba un `IsADirectoryError` en crudo desde dentro
+    de `pathlib`, sin decir qué esperaba. Medido el 17-ago-2026 sobre el repo ya publicado, y
+    lo pagué yo mismo invocándolo como sus hermanos.
+
+    Las tres formas, y ninguna adivina:
+      · termina en `.svg`  → es un FICHERO, exactamente ese.
+      · es una carpeta que existe, o termina en `/` → es una CARPETA, y dentro va `por_defecto`.
+      · cualquier otra cosa → **error explicado**. Antes de este arreglo, `--salida flyer-nuevo`
+        escribía un SVG sin extensión y `--png` sacaba `flyer-nuevo.png` al lado, que es
+        justo el tipo de resultado que parece que funcionó.
+    """
+    p = Path(salida) if salida else Path(por_defecto)
+    txt = str(salida)
+    if txt.endswith(("/", "\\")) or (p.exists() and p.is_dir()):
+        p = p / Path(por_defecto).name
+    elif p.suffix.lower() != ".svg":
+        raise SystemExit(
+            f"--salida «{salida}» no dice si es un fichero o una carpeta.\n"
+            f"  · para un FICHERO, acaba en .svg   →  --salida {txt or 'ruta'}.svg\n"
+            f"  · para una CARPETA, acaba en /     →  --salida {txt or 'ruta'}/   "
+            f"(dentro se llamará {Path(por_defecto).name})")
+    return p if p.is_absolute() else raiz / p
+
+
+def rotulo(p, raiz):
+    """El nombre de un fichero para imprimirlo: relativo al sistema si cae dentro, entero si no.
+
+    ⚠️ `Path.relative_to` LANZA `ValueError` cuando la ruta no está debajo. `flyer.py` y
+    `flyer_vertical.py` ya lo envolvían cada uno en su copia; `certificado.py` no, y con
+    `--salida` fuera del sistema **escribía los certificados y luego reventaba imprimiendo el
+    resumen**: trabajo hecho, ficheros en su sitio, y el comando devolviendo error. Medido el
+    17-ago-2026 desde un clon del repo público.
+
+    Es la trampa de siempre —una excepción declarada para una regla no la heredan sus
+    hermanas—, así que en vez de copiarla una tercera vez, se declara aquí.
+    """
+    try:
+        return Path(p).relative_to(raiz)
+    except ValueError:
+        return Path(p)

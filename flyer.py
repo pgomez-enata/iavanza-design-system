@@ -34,7 +34,8 @@ from pathlib import Path
 import auditoria
 from entorno import exige
 from piezas import (Pildora, Banner, Texto, envolver, inline, repartir, equilibrar, imagen,
-                   silueta_rayo, silueta_borde, XBOLD, BOLD, REGULAR, PRIM, ROLE, RAIZ, TOK)
+                   silueta_rayo, silueta_borde, destino_svg, rotulo,
+                   XBOLD, BOLD, REGULAR, PRIM, ROLE, RAIZ, TOK)
 
 # ───────────────────────────────────────────── anatomía (medida en la referencia)
 W, H       = 1920, 1080
@@ -616,23 +617,16 @@ def main():
         a.salida = "plantillas/flyer-evento--plantilla.svg"
 
     a.aliados = [s.strip() for s in a.aliados.split(",") if s.strip()]
-    dest = Path(a.salida)
-    if not dest.is_absolute():
-        dest = RAIZ / dest
-    def rotulo(p):
-        """La salida puede caer fuera del design system: entonces se muestra entera."""
-        try:
-            return p.relative_to(RAIZ)
-        except ValueError:
-            return p
+    dest = destino_svg(a.salida, "_salida/flyer.svg", RAIZ)
+
 
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(construir(a), encoding="utf-8")
-    print(f"✓ {rotulo(dest)}  ({dest.stat().st_size//1024} KB)")
+    print(f"✓ {rotulo(dest, RAIZ)}  ({dest.stat().st_size//1024} KB)")
     if a.png:
         png = dest.with_suffix(".png")
         subprocess.run(["rsvg-convert", str(dest), "-w", str(W), "-o", str(png)], check=True)
-        print(f"✓ {rotulo(png)}")
+        print(f"✓ {rotulo(png, RAIZ)}")
         if a.foto:
             cols, y = _canto_a_la_vista(png)
             if cols:
