@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GENERADO por build.py. Icono «lugar». Trazo 6.2 en caja de 100.
+     Es 0.077 × la altura dibujada, la misma regla que los iconos del diseñador. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="lugar">
+<title>lugar</title>
+<g fill="none" color="#FFFFFF" stroke="#FFFFFF" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 90S18 62 18 42a32 32 0 0 1 64 0c0 20-32 48-32 48z"/><circle cx="50" cy="41" r="12"/>
+</g>
+</svg>

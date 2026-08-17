@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GENERADO por build.py. Icono «chat». Trazo 6.2 en caja de 100.
+     Es 0.077 × la altura dibujada, la misma regla que los iconos del diseñador. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="chat">
+<title>chat</title>
+<g fill="none" color="#0262E5" stroke="#0262E5" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M88 50c0 19-17 34-38 34-5 0-10-1-14-2l-20 8 6-17c-6-6-10-14-10-23 0-19 17-34 38-34s38 15 38 34z"/><path d="M36 44h28M36 58h18"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Guias de «historia»: margenes, caja del logo y zonas seguras. NO es para publicar. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+<title>IAvanza — guías historia</title>
+<rect width="1080" height="1920" fill="#E8EFEF"/>
+<rect x="0" y="0" width="1080" height="269" fill="#E5004D" opacity=".10"/><rect x="0" y="1520" width="1080" height="400" fill="#E5004D" opacity=".10"/>
+<rect x="72" y="72" width="936" height="1776" fill="none" stroke="#E5004D" stroke-width="2" stroke-dasharray="12 10"/>
+<rect x="421.0" y="112.6" width="238" height="43.8" fill="#0262E5" opacity=".28"/>
+<circle cx="72" cy="461" r="7" fill="#E5004D"/>
+<text x="72" y="58" font-family="Archivo, Arial" font-size="18" fill="#E5004D">historia · 1080×1920 · margen 72/72 · logo 238px arriba-centro · el punto es la línea base del título</text>
+</svg>

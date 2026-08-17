@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GENERADO por build.py desde tokens.json — NO EDITAR A MANO.
+     Trama de puntos IAvanza. Rejilla rectangular: paso X 100, paso Y 112.9, punto Ø 35.7.
+     Escálalo o recórtalo como quieras: es un <pattern>, se repite solo. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 903" width="1300" height="903">
+<title>IAvanza — trama de puntos</title>
+<defs>
+  <pattern id="pts" width="100" height="112.9" patternUnits="userSpaceOnUse">
+    <circle cx="50.0" cy="56.45" r="17.85" fill="#0262E5"/>
+  </pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.674"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="1.0"/>
+  </linearGradient>
+  <mask id="m"><rect width="1300" height="903" fill="url(#fade)"/></mask>
+</defs>
+<rect width="1300" height="903" fill="url(#pts)" mask="url(#m)"/>
+</svg>

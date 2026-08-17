@@ -1,0 +1,41 @@
+{{NOMBRE_ACTIVIDAD}} entra a GEW 2026 · RD
+==========================================
+
+Hola {{NOMBRE}},
+
+{{NOMBRE_ACTIVIDAD}} queda dentro del calendario oficial de GEW 2026 · RD.
+
+  Fecha confirmada · {{FECHA}}
+  Nivel de acompañamiento · Nivel {{NIVEL}} · {{NOMBRE_NIVEL}}
+  Coordinador asignado · {{COORDINADOR}} · {{CONTACTO_COORDINADOR}}
+
+Lo que recibes en este nivel
+{{LISTA_SERVICIOS}}
+
+Lo que necesitamos de ti, con fecha
+
+  Qué · Cuándo
+
+  Confirmar por respuesta a este correo · 3 días
+  Materiales completos (checklist del Anexo) · {{FECHA_MATERIALES}}
+  Reunión técnica de 20 minutos · {{FECHA_REUNION}}
+  Datos de cierre después del evento · 5 días hábiles
+
+Adjuntamos tu ficha operativa de una página: lo acordado, en concreto. Revísala y confírmala.
+
+Si algo cambia —fecha, lugar, ponentes, formato— escríbenos el mismo día.
+
+Confirmo mi actividad: mailto:nombre@ejemplo.org?subject=Confirmo%20{{NOMBRE_ACTIVIDAD}}%20-%20GEW%202026
+
+-- 
+Mesa de Articulación GEW 2026 · RD
+Fundación Enlata × IAvanza Media
+Piero Gómez · nombre@ejemplo.org · WhatsApp 809-000-0000
+hola@ejemplo.org · enlata.do
+Semana Global de Emprendimiento 2026 · del 31 de octubre al 30 de noviembre, semana núcleo del 16 al 20
+
+---
+Recibes este correo porque inscribiste una actividad en la convocatoria GEW 2026 · República Dominicana.
+Responsable: Fundación Enlata, RNC 000000000. Bajas y rectificaciones: hola@ejemplo.org
+Política de privacidad: https://www.enlata.do/privacidad
+Datos tratados conforme a la Ley 172-13.

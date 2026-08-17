@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GENERADO por build.py. Icono «presencial». Trazo 6.2 en caja de 100.
+     Es 0.077 × la altura dibujada, la misma regla que los iconos del diseñador. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="presencial">
+<title>presencial</title>
+<g fill="none" color="#FFFFFF" stroke="#FFFFFF" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 88V26l28-14 28 14v62"/><path d="M12 88h76"/><path d="M34 44h8M58 44h8M34 62h8M58 62h8"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GENERADO por build.py. Icono «ponente». Trazo 6.2 en caja de 100.
+     Es 0.077 × la altura dibujada, la misma regla que los iconos del diseñador. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="ponente">
+<title>ponente</title>
+<g fill="none" color="#353535" stroke="#353535" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="38" y="10" width="24" height="42" rx="12"/><path d="M24 46a26 26 0 0 0 52 0"/><path d="M50 72v16"/><path d="M34 88h32"/>
+</g>
+</svg>

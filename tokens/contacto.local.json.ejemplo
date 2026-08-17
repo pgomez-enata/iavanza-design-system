@@ -1,0 +1,7 @@
+{
+  "_nota": "PLANTILLA. Copia este fichero a  (quítale el .ejemplo) y pon tus datos: pisa a tokens.json clave por clave, solo las que traiga. NO entra en git ni en el sello, así que cada máquina tiene los suyos.",
+  "nombre": "Ana Prueba",
+  "correo": "ana@ejemplo.org",
+  "telefono": "809-000-0000",
+  "whatsapp": "18090000000"
+}

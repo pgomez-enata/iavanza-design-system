@@ -1,0 +1,15 @@
+# Datos de una sola máquina: tu contacto real no entra en el repo.
+tokens/contacto.local.json
+*.local.json
+!*.local.json.ejemplo
+
+# Salidas y originales pesados.
+_salida/
+_derivados/
+_fuente/
+tokens/_sello.json
+
+# Sistema
+__pycache__/
+*.pyc
+.DS_Store

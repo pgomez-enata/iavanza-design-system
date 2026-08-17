@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "iavanza",
+  "displayName": "IAvanza",
+  "version": "1.6.0",
+  "description": "Sistema de diseño de IAvanza y de la co-marca Enlata × IAvanza: flyers, carruseles, decks, certificados, recap, firma y correos, con auditoría de marca automática.",
+  "author": {
+    "name": "Fundación Enlata"
+  },
+  "repository": "https://github.com/pgomez-enata/iavanza-design-system",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "diseño",
+    "marca",
+    "brand-system",
+    "svg",
+    "español",
+    "iavanza",
+    "enlata"
+  ]
+}

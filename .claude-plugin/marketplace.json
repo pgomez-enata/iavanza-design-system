@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "enlata",
+  "description": "Sistemas de diseño y herramientas de la Fundación Enlata.",
+  "owner": {
+    "name": "Fundación Enlata",
+    "url": "https://github.com/pgomez-enata"
+  },
+  "plugins": [
+    {
+      "name": "iavanza",
+      "source": {
+        "source": "github",
+        "repo": "pgomez-enata/iavanza-design-system"
+      },
+      "description": "Sistema de diseño de IAvanza y de la co-marca Enlata × IAvanza: flyers, carruseles, decks, certificados, recap, firma y correos, con auditoría de marca automática.",
+      "version": "1.6.0",
+      "category": "design",
+      "tags": [
+        "diseño",
+        "marca",
+        "español"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{{NOMBRE_ACTIVIDAD}} — cerremos con datos
+=========================================
+
+Hola {{NOMBRE}},
+
+Felicidades por {{NOMBRE_ACTIVIDAD}}.
+
+Ahora la parte que casi nadie hace y que es la que convierte un evento en impacto demostrable. Tienes 5 días hábiles para enviarnos:
+
+  · Asistencia real (cuántos se registraron y cuántos llegaron)
+  · Tus fotos y videos
+  · Resultados: proyectos, conexiones, acuerdos y lo que haya salido
+  · 1 o 2 testimonios de participantes (aunque sean de audio de WhatsApp)
+  · Qué funcionó y qué no. Sé honesto: esto se usa para mejorar, no para juzgarte.
+
+Con esto armamos tu reporte —el que le mandas a tus patrocinadores y a tu junta— y tu ficha en el Libro de Impacto GEW 2026.
+
+Tu material editado te llega en {{DIAS}} días.
+
+Enviar mis datos de cierre: {{LINK_CIERRE}}
+
+-- 
+Mesa de Articulación GEW 2026 · RD
+Fundación Enlata × IAvanza Media
+Piero Gómez · nombre@ejemplo.org · WhatsApp 809-000-0000
+hola@ejemplo.org · enlata.do
+Semana Global de Emprendimiento 2026 · del 31 de octubre al 30 de noviembre, semana núcleo del 16 al 20
+
+---
+Recibes este correo porque inscribiste una actividad en la convocatoria GEW 2026 · República Dominicana.
+Responsable: Fundación Enlata, RNC 000000000. Bajas y rectificaciones: hola@ejemplo.org
+Política de privacidad: https://www.enlata.do/privacidad
+Datos tratados conforme a la Ley 172-13.

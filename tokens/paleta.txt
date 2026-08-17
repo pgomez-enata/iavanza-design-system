@@ -1,0 +1,33 @@
+PALETA IAvanza — v1.6.0 (2026-08-13)
+Copia y pega estos códigos en Canva, PowerPoint o donde te pidan un color.
+
+MARCA
+  #0262E5   primario          isotipo, iconos, fondos de énfasis, botones
+  #FFFFFF   sobre-primario    texto y elementos encima del azul
+  #353535   texto             titulares y cuerpo sobre fondo claro
+  #3F566D   texto-suave       texto secundario, pies de foto, metadatos
+  #FFFFFF   superficie        fondo por defecto
+  #E8EFEF   superficie-clara  tarjetas, bloques alternos, fondos de sección
+  #F3F4F4   velo              marca de agua: logo o componente sobre foto/vídeo
+  #71DFE2   acento            SOLO relleno/gráfico o texto sobre oscuro. NUNCA texto sobre blanco (1.57:1)
+  #E8EFEF   borde             líneas divisorias
+
+COMUNIDADES
+  #CF5BE8   IA Design
+  #FF5B5C   IA Social
+  #F2CA06   IA Automate
+  #652FC1   IA Desarrolla
+  #02B57E   IA Datos
+  #FB9800   IA Maker
+  #20A03F   IA Finance
+  #183170   IA JCI
+  #00BBDA   IA Safety
+  #02665C   IA Legal
+  #EF0582   IA Human
+  #CA5B0E   IA Teachers
+  #0262E5   Puyadores
+
+CO-MARCA ENLATA
+  #3F1FDB   Enlata indigo
+  #E500DA   Enlata magenta
+  #000000   Enlata ink

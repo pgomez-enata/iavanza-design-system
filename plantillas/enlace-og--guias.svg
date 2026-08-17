@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Guias de «enlace-og»: margenes, caja del logo y zonas seguras. NO es para publicar. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<title>IAvanza — guías enlace-og</title>
+<rect width="1200" height="630" fill="#E8EFEF"/>
+
+<rect x="80" y="80" width="1040" height="470" fill="none" stroke="#E5004D" stroke-width="2" stroke-dasharray="12 10"/>
+<rect x="80.0" y="514.7" width="192" height="35.3" fill="#0262E5" opacity=".28"/>
+<circle cx="80" cy="149" r="7" fill="#E5004D"/>
+<text x="80" y="66" font-family="Archivo, Arial" font-size="20" fill="#E5004D">enlace-og · 1200×630 · margen 80/80 · logo 192px abajo-izquierda · el punto es la línea base del título</text>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GENERADO por build.py. Icono «temario». Trazo 6.2 en caja de 100.
+     Es 0.077 × la altura dibujada, la misma regla que los iconos del diseñador. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="temario">
+<title>temario</title>
+<g fill="none" color="#FFFFFF" stroke="#FFFFFF" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 26h56M30 50h56M30 74h38"/><circle cx="15" cy="26" r="4" fill="currentColor" stroke="none"/><circle cx="15" cy="50" r="4" fill="currentColor" stroke="none"/><circle cx="15" cy="74" r="4" fill="currentColor" stroke="none"/>
+</g>
+</svg>

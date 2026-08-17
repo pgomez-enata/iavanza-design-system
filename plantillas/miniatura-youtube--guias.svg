@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Guias de «miniatura-youtube»: margenes, caja del logo y zonas seguras. NO es para publicar. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+<title>IAvanza — guías miniatura-youtube</title>
+<rect width="1280" height="720" fill="#E8EFEF"/>
+
+<rect x="88" y="88" width="1104" height="544" fill="none" stroke="#E5004D" stroke-width="2" stroke-dasharray="12 10"/>
+<rect x="88.0" y="594.3" width="205" height="37.7" fill="#0262E5" opacity=".28"/>
+<circle cx="88" cy="167" r="7" fill="#E5004D"/>
+<text x="88" y="74" font-family="Archivo, Arial" font-size="22" fill="#E5004D">miniatura-youtube · 1280×720 · margen 88/88 · logo 205px abajo-izquierda · el punto es la línea base del título</text>
+</svg>

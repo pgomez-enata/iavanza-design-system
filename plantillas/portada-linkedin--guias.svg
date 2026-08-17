@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Guias de «portada-linkedin»: margenes, caja del logo y zonas seguras. NO es para publicar. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="1584" height="396">
+<title>IAvanza — guías portada-linkedin</title>
+<rect width="1584" height="396" fill="#E8EFEF"/>
+
+<rect x="104" y="56" width="1376" height="284" fill="none" stroke="#E5004D" stroke-width="2" stroke-dasharray="12 10"/>
+<rect x="104.0" y="174.7" width="253" height="46.6" fill="#0262E5" opacity=".28"/>
+<circle cx="428" cy="190" r="7" fill="#E5004D"/>
+<text x="104" y="42" font-family="Archivo, Arial" font-size="27" fill="#E5004D">portada-linkedin · 1584×396 · margen 104/56 · logo 253px izquierda-centro · el punto es la línea base del título</text>
+</svg>

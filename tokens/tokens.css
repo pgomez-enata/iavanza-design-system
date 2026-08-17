@@ -1,0 +1,91 @@
+/* GENERADO por build.py desde tokens.json — NO EDITAR A MANO */
+/* IAvanza design system v1.6.0 — 2026-08-13 */
+:root {
+  /* primitivos */
+  --ia-azul: #0262E5; /* EL AZUL DE LA MARCA (cerrado por Piero el 2-ago-2026, revirtiendo la decisión del 1-ago). Gana el valor DECLARADO por el diseñador en su hoja de colores sobre el MEDIDO en el PDF del vector. De paso mejora el contraste: blanco encima 5.41:1 contra 4.71:1 del otro. */
+  --ia-azul-vector: #0572DD; /* SEGUNDO TONO, en uso. No es un color retirado: el diseñador usa los dos azules juntos en las piezas de dos tonos (fondo del isotipo, silueta del rayo). Lo que cambió el 2-ago es cuál de los dos manda. ΔE2000 entre ambos = 6.2: se distinguen si se ponen al lado, así que en una misma pieza sólo conviven cuando el segundo tono es deliberado. */
+  --ia-ink: #353535;
+  --ia-gris-velo: #F3F4F4;
+  --ia-gris-claro: #E8EFEF;
+  --ia-cian: #71DFE2;
+  --ia-slate: #3F566D;
+  --ia-blanco: #FFFFFF;
+  --ia-negro: #000000;
+  --ia-gris-legacy: #DBDBDB; /* obsoleto — sustituido por gris-velo */
+
+  /* roles — usa ESTOS en el código, no los primitivos */
+  --ia-primario: var(--ia-azul); /* isotipo, iconos, fondos de énfasis, botones */
+  --ia-sobre-primario: var(--ia-blanco); /* texto y elementos encima del azul */
+  --ia-texto: var(--ia-ink); /* titulares y cuerpo sobre fondo claro */
+  --ia-texto-suave: var(--ia-slate); /* texto secundario, pies de foto, metadatos */
+  --ia-superficie: var(--ia-blanco); /* fondo por defecto */
+  --ia-superficie-clara: var(--ia-gris-claro); /* tarjetas, bloques alternos, fondos de sección */
+  --ia-velo: var(--ia-gris-velo); /* marca de agua: logo o componente sobre foto/vídeo */
+  --ia-acento: var(--ia-cian); /* SOLO relleno/gráfico o texto sobre oscuro. NUNCA texto sobre blanco (1.57:1) */
+  --ia-borde: var(--ia-gris-claro); /* líneas divisorias */
+
+  /* comunidades */
+  --ia-com-design: #CF5BE8; /* IA Design */
+  --ia-com-social: #FF5B5C; /* IA Social */
+  --ia-com-automate: #F2CA06; /* IA Automate */
+  --ia-com-desarrolla: #652FC1; /* IA Desarrolla */
+  --ia-com-datos: #02B57E; /* IA Datos */
+  --ia-com-maker: #FB9800; /* IA Maker */
+  --ia-com-finance: #20A03F; /* IA Finance */
+  --ia-com-jci: #183170; /* IA JCI */
+  --ia-com-safety: #00BBDA; /* IA Safety */
+  --ia-com-legal: #02665C; /* IA Legal */
+  --ia-com-human: #EF0582; /* IA Human */
+  --ia-com-teachers: #CA5B0E; /* IA Teachers */
+  --ia-com-puyadores: #0262E5; /* Puyadores */
+
+  /* divisiones (capa de marca) */
+  --ia-div-human: #FF5B5C;
+  --ia-div-data: #02B57E;
+  --ia-div-content: #CF5BE8;
+  --ia-div-legal: #02665C;
+  --ia-div-business: #FB9800;
+  --ia-div-finance: #20A03F;
+  --ia-div-develop: #652FC1;
+  --ia-div-safety: #00BBDA;
+  --ia-div-automate: #F2CA06;
+  --ia-div-testers: #EF0707;
+  --ia-div-trainers: #183170;
+
+  /* co-marca Enlata */
+  --enlata-indigo: #3F1FDB;
+  --enlata-magenta: #E500DA;
+  --enlata-ink: #000000;
+
+  /* tipografía */
+  --ia-font-display: 'Archivo';
+  --ia-fvar-display: 'wght' 800 'wdth' 112.5;
+  --ia-font-titular: 'Archivo';
+  --ia-fvar-titular: 'wght' 800 'wdth' 100;
+  --ia-font-cuerpo: 'Archivo';
+  --ia-fvar-cuerpo: 'wght' 400 'wdth' 100;
+  --ia-font-subtitulos_video: 'Poppins';
+  --ia-fvar-subtitulos_video: 'wght' 600;
+
+  /* escala tipográfica (px) */
+  --ia-text-xs: 12.8px;
+  --ia-text-sm: 16px;
+  --ia-text-md: 20px;
+  --ia-text-lg: 25px;
+  --ia-text-xl: 31.25px;
+  --ia-text-2xl: 39px;
+  --ia-text-3xl: 48.8px;
+  --ia-text-4xl: 61px;
+
+  /* espaciado (px) */
+  --ia-space-1: 4px;
+  --ia-space-2: 8px;
+  --ia-space-3: 12px;
+  --ia-space-4: 16px;
+  --ia-space-5: 24px;
+  --ia-space-6: 32px;
+  --ia-space-7: 48px;
+  --ia-space-8: 64px;
+  --ia-space-9: 96px;
+  --ia-space-10: 128px;
+}

@@ -1,0 +1,9 @@
+letra	archivo	asunto	largo_asunto	preheader	largo_preheader
+A	correo-A-acuse	Recibimos tu actividad para GEW 2026 · {{NOMBRE_ACTIVIDAD}}	59	Lo revisamos y te respondemos con fecha. Esto es lo que sigue.	62
+B	correo-B-aprobada	{{NOMBRE_ACTIVIDAD}} entra a GEW 2026 · RD	42	Tu actividad entra al calendario oficial. Esto es lo que sigue.	63
+C	correo-C-falta-info	{{NOMBRE_ACTIVIDAD}} — nos falta poco para evaluarla	52	Nos falta poco para poder evaluarla. Te decimos exactamente qué.	64
+D	correo-D-lista-espera	{{NOMBRE_ACTIVIDAD}} — en lista de espera para el {{FECHA}}	59	Tu actividad está bien armada. El problema es el día, no tú.	60
+E	correo-E-no-incluida	{{NOMBRE_ACTIVIDAD}} — nuestra respuesta	40	Te debemos una respuesta clara, y aquí va. Con lo que sí sigue abierto.	71
+F	correo-F-materiales	Faltan 21 días para {{NOMBRE_ACTIVIDAD}} — necesitamos tus materiales	69	Faltan 21 días. Estos son los materiales que necesitamos de ti.	63
+G	correo-G-cierre	{{NOMBRE_ACTIVIDAD}} — cerremos con datos	41	La parte que casi nadie hace y convierte el evento en impacto.	62
+H	H-whatsapp	(WhatsApp, sin asunto)	0		0

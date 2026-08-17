@@ -1,0 +1,799 @@
+# GENERADO por build.py desde tokens.json — NO EDITAR A MANO
+meta:
+  marca: "IAvanza"
+  version: "1.6.0"
+  actualizado: "2026-08-13"
+  descripcion: "FUENTE DE VERDAD del sistema de diseño IAvanza. Todo lo demás (CSS, YAML, Python, SVG recoloreados, overlays de video) se GENERA desde aquí con `python3 build.py`. No edites los archivos generados: edita este y vuelve a correr el build."
+  fuentes_de_verdad:
+    - "IAvanza Final.pdf — vector oficial de la marca (logo, isotipo, 11 divisiones)."
+    - "plantillas para redes IAvanza.ai — paquete del diseñador, 1-ago-2026 (componentes, patrones, hoja de colores, hojas de márgenes)."
+    - "IAvanza_Logos_Comunidades — lockups de comunidad. Los 11 primeros generados el 1-ago-2026; IA Human e IA Teachers el 7-ago-2026 con `03 Comunidades/_generador/lockup.py`, que reconstruye la geometría del vector y regenera los 11 anteriores byte a byte."
+  privado:
+    _nota: "⚠️ LO QUE NO SALE DEL TALLER. Punteros a los campos con datos personales o de contacto real. `empaquetar.py` los sustituye por los de ejemplo antes de armar el paquete público, y `prepublicar.py` falla si alguno se cuela. Añadir una entrada aquí es lo único que hace falta para que un dato nuevo deje de viajar; NO se borran del sistema local, que sigue completo."
+    punteros:
+      - "meta.fuentes_de_verdad"
+      - "contacto"
+      - "color.comunidades.*.champions"
+    nombres_permitidos:
+      - "Piero"
+      - "Piero Gómez"
+    _nombres_permitidos_nota: "El autor del repo. Su nombre SÍ puede aparecer —es quien publica— pero sale igual del listado de champions, que es donde no aporta nada."
+    motivo:
+      meta.fuentes_de_verdad: "Lleva rutas de carpetas locales de la máquina del autor. No sirven a nadie más y describen su disco."
+      contacto: "Correo, celular y RNC reales. En un repo público quedan raspables por bots para siempre."
+      color.comunidades.*.champions: "23 personas reales, voluntarias de la comunidad. Nadie les preguntó si querían salir en un repo público. El sistema de diseño no necesita saber quién lidera una comunidad: necesita su nombre, su slug y su color."
+  decisiones_cerradas:
+    - "AZUL — cerrado por Piero el 2-ago-2026: manda #0262E5, el valor que el diseñador declaró en su hoja «Colores a usar». Revierte la decisión del 1-ago (#0572DD, que era el valor medido en el PDF del vector). #0572DD NO se retira: pasa a segundo tono y sigue en uso donde el diseñador usa los dos azules a la vez. Todo lo generado —lockup incluido— se recoloreó al nuevo azul para que no salgan dos azules en la misma pieza."
+    - "APOYO — cerrado por Piero el 1-ago-2026: #71DFE2 y #3F566D son colores de apoyo, para dar contraste cuando hace falta. El protagonista es siempre el azul."
+    - "TAXONOMÍA — cerrado por Piero el 1-ago-2026: conviven las dos capas, «divisiones» (marca) y «comunidades» (operación), con el mapeo explícito."
+    - "ICONOS — cerrado por Piero el 2-ago-2026: «dame los iconos que faltan, hazlo tú». Se dibujaron 17 más (38 en total) y en `iconografia._no_estan` queda escrito por qué no están los descartados. Ver DECISIONES.md #6."
+    - "TONO DE VOZ — cerrado por Piero el 2-ago-2026: «IAvanza es Semiformal y directo». Las dos palabras son suyas; las reglas derivadas están en `tono` y en DESIGN.md, sección «Tono de voz». Ver DECISIONES.md #7."
+    - "COMPOSICIÓN DE LOS FLYERS — cerrado por Piero el 2-ago-2026: la silueta sobre la que va la foto es el RAYO del isotipo (pág. 14 del .ai), y los tres formatos verticales se rehicieron siguiendo las tarjetas reales del IA Lab. Antes eran curvas inventadas por mí."
+    - "TITULAR DE LOS FLYERS — cerrado por Piero el 2-ago-2026: el antetítulo va EN AZUL y primero, y el título sigue en ink, en los DOS formatos. El 16:9 lo hacía al revés (antetítulo en ink, título en azul, como el flyer de Cenntro) y era la única inconsistencia declarada del sistema. Se mantiene la diferencia de MAQUETA, no de color: en 16:9 el arranque ocupa su propia línea y en vertical los dos colores van seguidos en la misma frase."
+    - "PIEZAS YA PUBLICADAS — cerrado por Piero el 2-ago-2026: «si ya las piezas están publicadas se dejan así, a partir de ahora todo es con el nuevo sistema». No se regenera nada publicado (ni el azul #0572DD de las tarjetas del IA Lab, la marca de agua y el endcard, ni el orden viejo del titular), y toda pieza NUEVA sale del sistema."
+  decisiones_pendientes:
+    - "FOTOGRAFÍA: la regla del velo azul (sección «Fotografía» de DESIGN.md) es propuesta mía, no viene del diseñador. Ver DECISIONES.md #8."
+    - "CO-MARCA: el orden y la proporción Enlata × IAvanza (sección «Co-marca» de DESIGN.md) están deducidos de piezas anteriores, no los escribió nadie. Ver DECISIONES.md #9."
+    - "ICONOS, lo que queda: si alguno de los 21 originales no se va a usar nunca, se quita. Lo contrario —los que faltaban— ya está hecho."
+  paquete_publico: "Este es el paquete PÚBLICO del sistema. El contacto y los nombres de personas se sustituyeron por valores de ejemplo con `empaquetar.py`. Pon los tuyos en `tokens/contacto.local.json` (copia `contacto.local.json.ejemplo`) y corre `python3 build.py`."
+contacto:
+  _nota: "⚠️ PRIVADO — ver meta.privado. Datos reales de contacto, en UN solo sitio. Antes vivían a mano dentro de correo.py y firma.py, y de ahí se hornearon en 51 plantillas: cambiar un teléfono eran 51 ediciones. Los generadores leen de aquí con `piezas.contacto()`. Para valores propios sin tocar este fichero, crea `tokens/contacto.local.json` con solo las claves que quieras cambiar: pisa a este y NO entra en git."
+  nombre: "Tu Nombre"
+  cargo: "Tu cargo"
+  org: "Tu organización"
+  correo: "nombre@ejemplo.org"
+  correo_institucional: "hola@ejemplo.org"
+  telefono: "809-000-0000"
+  whatsapp: "18090000000"
+  web: "ejemplo.org"
+  linkedin: "linkedin.com/in/tu-perfil"
+  comunidad: ""
+  rnc: "000000000"
+  ciudad: "Tu ciudad"
+color:
+  primitivos:
+    azul:
+      hex: "#0262E5"
+      origen: "hoja «Colores a usar» del diseñador (pág. 13 del .ai) + banner del expositor (pág. 6) + el tono interior de la silueta del rayo (pág. 14)"
+      estado: "EL AZUL DE LA MARCA (cerrado por Piero el 2-ago-2026, revirtiendo la decisión del 1-ago). Gana el valor DECLARADO por el diseñador en su hoja de colores sobre el MEDIDO en el PDF del vector. De paso mejora el contraste: blanco encima 5.41:1 contra 4.71:1 del otro."
+    azul-vector:
+      hex: "#0572DD"
+      origen: "vector oficial IAvanza Final.pdf y el .ai del diseñador — lockup (pág. 7), iconos (pág. 2-4) y el tono exterior de la silueta del rayo (pág. 14)"
+      estado: "SEGUNDO TONO, en uso. No es un color retirado: el diseñador usa los dos azules juntos en las piezas de dos tonos (fondo del isotipo, silueta del rayo). Lo que cambió el 2-ago es cuál de los dos manda. ΔE2000 entre ambos = 6.2: se distinguen si se ponen al lado, así que en una misma pieza sólo conviven cuando el segundo tono es deliberado."
+    ink:
+      hex: "#353535"
+      origen: "vector oficial — wordmark VANZA, nombres de división, textos"
+    gris-velo:
+      hex: "#F3F4F4"
+      origen: "todas las variantes «tenues» del paquete del diseñador"
+    gris-claro:
+      hex: "#E8EFEF"
+      origen: "hoja «Colores a usar» — superficie clara"
+    cian:
+      hex: "#71DFE2"
+      origen: "hoja «Colores a usar» — sin rol declarado"
+    slate:
+      hex: "#3F566D"
+      origen: "hoja «Colores a usar» — sin rol declarado"
+    blanco:
+      hex: "#FFFFFF"
+    negro:
+      hex: "#000000"
+    gris-legacy:
+      hex: "#DBDBDB"
+      origen: "brand.json v0 («reverse»)"
+      estado: "obsoleto — sustituido por gris-velo"
+  roles:
+    _jerarquia: "El protagonista es SIEMPRE el azul. `acento` y `texto-suave` son colores de apoyo: se usan cuando hace falta contraste o separar niveles, no para decorar. Si una pieza se puede resolver sólo con azul + ink + blanco, se resuelve así."
+    primario:
+      ref: "azul"
+      uso: "isotipo, iconos, fondos de énfasis, botones"
+    sobre-primario:
+      ref: "blanco"
+      uso: "texto y elementos encima del azul"
+    texto:
+      ref: "ink"
+      uso: "titulares y cuerpo sobre fondo claro"
+    texto-suave:
+      ref: "slate"
+      uso: "texto secundario, pies de foto, metadatos"
+    superficie:
+      ref: "blanco"
+      uso: "fondo por defecto"
+    superficie-clara:
+      ref: "gris-claro"
+      uso: "tarjetas, bloques alternos, fondos de sección"
+    velo:
+      ref: "gris-velo"
+      uso: "marca de agua: logo o componente sobre foto/vídeo"
+    acento:
+      ref: "cian"
+      uso: "SOLO relleno/gráfico o texto sobre oscuro. NUNCA texto sobre blanco (1.57:1)"
+    borde:
+      ref: "gris-claro"
+      uso: "líneas divisorias"
+  comunidades:
+    _nota: "Nombre operativo real de cada comunidad. Es la taxonomía que se usa hoy en WhatsApp y en los logos de comunidad."
+    _regla_sobre_oscuro: "La superficie oscura contra la que se mide es el ink (#353535), no el navy: es la más clara de las dos y por tanto el peor caso. Quien no llega a 3:1 contra ella —el mínimo WCAG 1.4.11 para un gráfico— lleva una versión aclarada (mezcla con blanco hasta 3:1). Los tres archivos `lockup-*-oscuro.svg` que ya existían apuntaban a ~2.1:1 y se quedan cortos: se regeneran con estos valores."
+    _pendiente_sobre_oscuro: "⚠ Cuatro comunidades tienen variante aclarada (desarrolla, jci, legal, puyadores) pero SEIS quedan por debajo de 3:1 contra el ink: IA Human e IA Teachers están en 2.93. No la llevan porque el 7-ago-2026 sus colores se eligieron midiendo contra el NAVY (#08182C), donde dan 4.26:1, y con ese criterio se generaron y entregaron sus piezas «logo fondo oscuro» en `01 Logos/11 IA Human` y `12 IA Teachers`. Si se decide aplicarles el criterio del ink, las aclaradas serían #F01288 (human) y #CB5E13 (teachers) —5% y 2% de blanco, indistinguibles a ojo— y habría que regenerar y volver a repartir esas dos piezas. Decisión de Piero."
+    design:
+      hex: "#CF5BE8"
+      nombre: "IA Design"
+      hereda_de: "content"
+      contraste_sobre_ink: 3.69
+      champions:
+    social:
+      hex: "#FF5B5C"
+      nombre: "IA Social"
+      hereda_de: "human"
+      contraste_sobre_ink: 4.03
+      champions:
+    automate:
+      hex: "#F2CA06"
+      nombre: "IA Automate"
+      hereda_de: "automate"
+      contraste_sobre_ink: 7.73
+      champions:
+    desarrolla:
+      hex: "#652FC1"
+      nombre: "IA Desarrolla"
+      hereda_de: "develop"
+      contraste_sobre_ink: 1.59
+      sobre_oscuro: "#9069D2"
+      champions:
+    datos:
+      hex: "#02B57E"
+      nombre: "IA Datos"
+      hereda_de: "data"
+      contraste_sobre_ink: 4.62
+      champions:
+    maker:
+      hex: "#FB9800"
+      nombre: "IA Maker"
+      hereda_de: "business"
+      contraste_sobre_ink: 5.6
+      champions:
+    finance:
+      hex: "#20A03F"
+      nombre: "IA Finance"
+      hereda_de: "finance"
+      contraste_sobre_ink: 3.6
+      champions:
+    jci:
+      hex: "#183170"
+      nombre: "IA JCI"
+      hereda_de: "trainers"
+      contraste_sobre_ink: 1.0
+      sobre_oscuro: "#6F7EA6"
+      champions:
+    safety:
+      hex: "#00BBDA"
+      nombre: "IA Safety"
+      hereda_de: "safety"
+      contraste_sobre_ink: 5.33
+      champions:
+    legal:
+      hex: "#02665C"
+      nombre: "IA Legal"
+      hereda_de: "legal"
+      contraste_sobre_ink: 1.79
+      sobre_oscuro: "#3D8A82"
+      champions:
+    human:
+      hex: "#EF0582"
+      nombre: "IA Human"
+      _nota: "Alta del 7-ago-2026. Color elegido MIDIENDO en «03 Comunidades/_generador/colores.py»: ΔE2000 ≥ 19 contra las once anteriores (el más cercano es social, 19.7), ≥3:1 sobre blanco (4.19) y sobre el navy #08182C (4.26), y mismo L*/croma que la familia. OJO: no confundir con `color.divisiones.human` (#FF5B5C), que es la división HUMAN del vector oficial y se llama IA Social como comunidad."
+      contraste_sobre_ink: 2.93
+      champions:
+    teachers:
+      hex: "#CA5B0E"
+      nombre: "IA Teachers"
+      _nota: "Alta del 7-ago-2026. Mismo procedimiento que IA Human: ΔE2000 mínimo 20.3 (contra maker), 4.19:1 sobre blanco y 4.26:1 sobre el navy. Las dos nuevas se separan entre sí ΔE 36.4. No hereda de ninguna división del vector: TEACHERS no existe ahí (TRAINERS es IA JCI)."
+      contraste_sobre_ink: 2.93
+      champions:
+    puyadores:
+      hex: "#0262E5"
+      nombre: "Puyadores"
+      hereda_de: "primario"
+      _nota: "Puyadores no tiene color propio: es el azul de la marca. Cuando cambia el primario, cambia esta comunidad con él, y sus cuatro lockups se recolorean en gen_logo()."
+      contraste_sobre_ink: 2.27
+      sobre_oscuro: "#2D7DE9"
+      champions:
+  tolerados:
+    _nota: "Colores que aparecen en los archivos heredados y que la auditoría NO marca como error, con el motivo. Si aparece cualquier otro hex, `build.py verificar` lo canta."
+    #F4F4F4: "Texto de la pestaña en los banners del diseñador. Es #F3F4F4 con un dígito cambiado — visualmente idéntico, pero es un descuido: pedir a el diseñador que lo unifique."
+    #CCCCCC: "Gris de las guías punteadas en las hojas de márgenes. No es color de marca, es anotación."
+    #7748C8: "Variante -oscuro heredada de IA Desarrolla (2.07:1). Queda por debajo del mínimo; se sustituye por sobre_oscuro #9069D2."
+    #526494: "Variante -oscuro heredada de IA JCI (2.11:1). Se sustituye por #6F7EA6."
+    #147167: "Variante -oscuro heredada de IA Legal (2.10:1). Se sustituye por #3D8A82."
+    #E5004D: "Magenta de las hojas de guías (plantillas/*--guias.svg). Está fuera de la paleta A PROPÓSITO: si aparece en una pieza, es que alguien publicó la hoja de guías por error."
+  divisiones:
+    _nota: "Las 11 divisiones tal como aparecen en el vector oficial IAvanza Final.pdf. Capa de MARCA. Dos de ellas (human→social, content→design, business→maker, trainers→jci) se renombraron al pasar a comunidad; TESTERS no tiene comunidad activa."
+    human:
+      hex: "#FF5B5C"
+      nombre: "HUMAN"
+    data:
+      hex: "#02B57E"
+      nombre: "DATA"
+    content:
+      hex: "#CF5BE8"
+      nombre: "CONTENT"
+    legal:
+      hex: "#02665C"
+      nombre: "LEGAL"
+    business:
+      hex: "#FB9800"
+      nombre: "BUSINESS"
+    finance:
+      hex: "#20A03F"
+      nombre: "FINANCE"
+    develop:
+      hex: "#652FC1"
+      nombre: "DEVELOP"
+    safety:
+      hex: "#00BBDA"
+      nombre: "SAFETY"
+    automate:
+      hex: "#F2CA06"
+      nombre: "AUTOMATE"
+    testers:
+      hex: "#EF0707"
+      nombre: "TESTERS"
+    trainers:
+      hex: "#183170"
+      nombre: "TRAINERS"
+  co-marca-enlata:
+    _nota: "Verificado contra el paquete del diseñador y contra enlata.do: coinciden exacto. No hay drift."
+    indigo:
+      hex: "#3F1FDB"
+    magenta:
+      hex: "#E500DA"
+    ink:
+      hex: "#000000"
+    _construccion:
+      vigente: "PLANA: letras en #000000 + cuadrado #3F1FDB sobre la L + punto #E500DA. Vector: co-marca/enlata-wordmark.svg (del .ai que mandó el diseñador el 1-ago-2026)."
+      retirada: "⚠️ PASTILLA: «EN LATA.» en blanco sobre placa índigo redondeada. Piero la marcó como VIEJA el 2-ago-2026. NO es otra presentación del mismo logo: el LETTERING es distinto (la plana es más pesada y más ancha). Queda fuera de uso."
+      arrastra_a: "⚠️ TODO `04 Marca/logo_enlata/` se trazó con potrace desde ese arte (su build.py apunta a enlata-pill-clean.png), así que el kit entero —svg, png y pdf— es la construcción retirada. También los assets de Enlata en `01 Video/` y en la skill de reels."
+      pendiente: "Piero va a entregar el arte definitivo. Hasta entonces se usa la plana. Cuando llegue: python3 firma.py --logo /ruta"
+tipografia:
+  _nota: "El paquete del diseñador viene tipografiado en Acumin Variable Concept (Adobe Fonts, de pago). NO se puede empaquetar en web ni en el pipeline de vídeo. Todo se re-tipografía en Archivo, que es la fuente del propio logo y es OFL."
+  familias:
+    display:
+      familia: "Archivo"
+      archivo: "fuentes/Archivo-VF.ttf"
+      ejes:
+        wght: 800
+        wdth: 112.5
+      alias: "Archivo SemiExpanded ExtraBold"
+      uso: "isologo, wordmark VANZA, nombres de comunidad, titulares de marca"
+      licencia: "OFL"
+    titular:
+      familia: "Archivo"
+      archivo: "fuentes/Archivo-VF.ttf"
+      ejes:
+        wght: 800
+        wdth: 100
+      uso: "titulares dentro de piezas (NOMBRE del banner de expositor, encabezados)"
+      licencia: "OFL"
+    cuerpo:
+      familia: "Archivo"
+      archivo: "fuentes/Archivo-VF.ttf"
+      ejes:
+        wght: 400
+        wdth: 100
+      uso: "rótulos de píldoras, puesto, texto corrido, UI"
+      licencia: "OFL"
+    subtitulos_video:
+      familia: "Poppins"
+      archivo: "fuentes/Poppins-SemiBold.ttf"
+      ejes:
+        wght: 600
+      uso: "subtítulos quemados en reels y shorts (video-standard.yaml)"
+      licencia: "OFL"
+    _prohibida:
+      familia: "Acumin Variable Concept"
+      motivo: "Adobe Fonts, licencia de pago y no empaquetable. Aparece en el .ai original; en producción se sustituye por Archivo."
+  metricas_archivo:
+    unitsPerEm: 1000
+    capHeight: 686
+    formula_tamano: "font-size = altura_de_caja_alta / 0.686"
+  escala:
+    _nota: "Escala 1.25 (tercera mayor) sobre base 16. Los tamaños reales de los componentes del diseñador están en `componentes`, no aquí."
+    xs: 12.8
+    sm: 16
+    md: 20
+    lg: 25
+    xl: 31.25
+    2xl: 39
+    3xl: 48.8
+    4xl: 61
+logo:
+  isotipo:
+    viewBox:
+      - 90.46
+      - 52.85
+    fill_rule: "evenodd"
+    nota: "El fill-rule evenodd es obligatorio: es lo que deja el hueco triangular de la «A». Sin él la A se rellena."
+  lockup:
+    construccion: "El nombre va alineado ABAJO con el isotipo (misma línea base, NO centrado vertical). El isotipo sobresale por arriba porque es más alto que las mayúsculas."
+    font_size_x_alto_isotipo: 1.0759
+    cap_height_x_alto_isotipo: 0.7393
+    avance_texto_x_ancho_isotipo: 0.0164
+    solape_visual_x_ancho_isotipo: -0.024
+    nota_solape: "Medido en la hoja oficial: el trazo de la V empieza 2.4% del ancho del isotipo ANTES del borde derecho del isotipo. No chocan porque están a distinta altura; es anidado, no colisión."
+    verificado: "cap/alto medido = 0.7393 vs teórico 1.0759 × 0.686 = 0.7381. Coincide."
+  clearspace:
+    minimo_x_alto_isotipo: 0.3333
+    recomendado_x_alto_isotipo: 1.0
+    nota: "La hoja oficial «Margenes de logos-02» mide 0.3135 × el alto del isotipo en los 4 lados. Redondeo a 1/3 para que sea fácil de recordar y quede del lado seguro. El 1× de brand.json v0 pasa a ser el margen CÓMODO, no el mínimo."
+  tamano_minimo:
+    lockup_ancho_px: 120
+    isotipo_ancho_px: 48
+    nota: "Por debajo de 120 px de ancho no uses el lockup: usa sólo el isotipo."
+  variantes:
+    sobre-claro: "isotipo azul + wordmark ink"
+    sobre-oscuro: "todo blanco"
+    sobre-color: "todo blanco"
+    mono: "todo ink, o todo blanco"
+    velo: "todo gris-velo (#F3F4F4) — marca de agua sobre foto o vídeo"
+  prohibido:
+    - "deformar o cambiar proporciones"
+    - "rotar"
+    - "rellenar el hueco triangular de la A"
+    - "escribir «IA» al lado del isotipo (el isotipo YA es la «iA»: se lee «iA DESIGN», no «iA IA Design»)"
+    - "poner el isotipo azul sobre fondos de bajo contraste"
+    - "recolorear el isotipo fuera de la paleta de comunidades"
+componentes:
+  pildora:
+    _nota: "Rótulo con icono a la izquierda. Tres variantes de contenido: FECHA, HORA, MODALIDAD. Sin caja de fondo."
+    icono:
+      grosor_trazo_x_alto: 0.077
+      medido: "89-92 px sobre un icono de ~1160 px de alto en las tres píldoras"
+      remates: "redondeados"
+      color: "primario"
+    rotulo:
+      color: "ink"
+      caja: "mayúsculas"
+      familia: "cuerpo"
+    variante_velo: "icono y rótulo enteros en gris-velo (#F3F4F4)"
+    proporciones:
+      _nota: "Medidas sacadas de la composición real del flyer, no inventadas."
+      caja_alta_x_alto_icono: 0.43
+      aire_icono_texto_x_alto_icono: 0.3
+      interlinea_x_alto_icono: 0.57
+      regla: "Con dos líneas, el bloque de texto mide EXACTAMENTE lo mismo de alto que el icono. Con una sola línea, el texto va centrado sobre el icono."
+      peso: 800
+    contenido:
+      _nota: "En uso real la píldora no lleva el rótulo genérico, lleva el dato."
+      fecha:
+        icono: "fecha"
+        lineas:
+          - "AGOSTO"
+          - "06 DE 2026"
+      hora:
+        icono: "hora"
+        lineas:
+          - "7:00 P. M."
+      modalidad-online:
+        icono: "modalidad"
+        lineas:
+          - "MODALIDAD"
+          - "ONLINE"
+      modalidad-presencial:
+        icono: "presencial"
+        lineas:
+          - "MODALIDAD"
+          - "PRESENCIAL"
+      lugar:
+        icono: "lugar"
+        lineas:
+          - "LUGAR"
+          - "NOMBRE DEL SITIO"
+  banner_expositor:
+    _nota: "Banner de identificación de ponente. Pestaña superior con el rol + cuerpo con nombre y puesto. Forma de bandera con esquinas redondeadas y borde izquierdo inclinado."
+    viewBox:
+      - 1507.07
+      - 635.807
+    variantes:
+      azul:
+        pestana: "ink"
+        cuerpo: "azul"
+        texto_pestana: "gris-velo"
+        texto_cuerpo: "blanco"
+      claro:
+        pestana: "azul"
+        cuerpo: "gris-velo"
+        texto_pestana: "gris-velo"
+        texto_cuerpo: "ink"
+    texto:
+      rol:
+        cap_height: 56.75
+        baseline_y: 120.33
+        x: 279.9
+        peso: 400
+      nombre:
+        cap_height: 110.02
+        baseline_y: 387.55
+        x: 212.6
+        peso: 800
+      puesto:
+        cap_height: 72.75
+        baseline_y: 550.61
+        x: 212.6
+        peso: 400
+    nota_color: "Los banners venían del diseñador en #0262E5. El 1-ago se recolorearon a #0572DD para seguir la decisión de entonces, y el 2-ago volvieron a #0262E5 al cerrar Piero el azul ahí. O sea: la pestaña del banner vuelve a tener el color con el que la dibujó el diseñador. Ver DECISIONES.md #1."
+    tipografia:
+      _nota: "El .ai venía en Acumin. Re-tipografiado en Archivo y convertido a TRAZO, porque el @font-face incrustado NO lo respeta el renderizador (probado con rsvg el 1-ago)."
+      rol:
+        peso: 700
+        tracking_em: 0.055
+      nombre:
+        peso: 800
+      puesto:
+        peso: 400
+patrones:
+  trama_puntos:
+    _nota: "Rejilla de puntos con degradado de opacidad de izquierda a derecha. Rejilla RECTANGULAR, no cuadrada."
+    diametro: 35.7
+    paso_x: 100
+    paso_y: 112.9
+    color: "primario"
+    opacidad:
+      izquierda: 0.674
+      derecha: 1.0
+    medido_en: "Elementos para la IA-15.png (5662×3785): Ø 159.8 px, paso X 447.2 px, paso Y 504.9 px, 13 columnas × 8 filas"
+  fondo_isotipo:
+    _nota: "Isotipo gigante recortado a sangre + trama de puntos en la esquina. Fondo de portada. El diseñador lo dibujó en dos tonos de azul, uno encima del otro, pero entre los dos azules hay 1,15:1: no se veía nada. Aquí el isotipo va en blanco al 8,5% sobre el azul de la marca. Los dos azules se usan para poner una forma AL LADO de otra (ver silueta_rayo), no una encima de otra."
+    tonos:
+      - "azul"
+formatos:
+  _nota: "Lienzos y rejilla. Reglas: margen = 6.7% del ancho (redondeado a múltiplo de 8); en lienzos más anchos que 2:1 el margen vertical baja a 14% del alto. El lockup ocupa 22% del ancho (16% en lienzos apaisados) y va abajo a la izquierda, salvo en historia, que va arriba centrado como en los reels. Los formatos con `generador` no llevan plantilla genérica: los arma su propio script, que sabe maquetar el contenido."
+  post-cuadrado:
+    w: 1080
+    h: 1080
+    margen_x: 72
+    margen_y: 72
+    logo_ancho: 238
+    logo_pos: "abajo-izquierda"
+    uso: "Instagram, LinkedIn, Facebook"
+  post-retrato:
+    w: 1080
+    h: 1350
+    margen_x: 72
+    margen_y: 72
+    logo_ancho: 238
+    logo_pos: "abajo-izquierda"
+    uso: "Instagram retrato — el formato que más pantalla ocupa en el feed"
+  historia:
+    w: 1080
+    h: 1920
+    margen_x: 72
+    margen_y: 72
+    logo_ancho: 238
+    logo_pos: "arriba-centro"
+    seguro_arriba: 269
+    seguro_abajo: 400
+    uso: "Historia, reel y short. Coincide con el estándar de vídeo."
+    _zona_segura: "Sale de `zona_segura.vertical_1080x1920`. NO editar aquí."
+  portada-linkedin:
+    w: 1584
+    h: 396
+    margen_x: 104
+    margen_y: 56
+    logo_ancho: 253
+    logo_pos: "izquierda-centro"
+    uso: "Portada del perfil de LinkedIn. ⚠️ en móvil se recorta por los lados: deja lo importante en el tercio central."
+  miniatura-youtube:
+    w: 1280
+    h: 720
+    margen_x: 88
+    margen_y: 88
+    logo_ancho: 205
+    logo_pos: "abajo-izquierda"
+    uso: "Miniatura de YouTube. ⚠️ la esquina inferior derecha la tapa la duración del vídeo."
+  enlace-og:
+    w: 1200
+    h: 630
+    margen_x: 80
+    margen_y: 80
+    logo_ancho: 192
+    logo_pos: "abajo-izquierda"
+    uso: "Vista previa al compartir un enlace (Open Graph / WhatsApp / LinkedIn)"
+  flyer-evento:
+    w: 1920
+    h: 1080
+    margen_x: 128
+    margen_y: 96
+    logo_ancho: 480
+    logo_pos: "arriba-izquierda"
+    generador: "flyer.py"
+    corte: 0.49
+    uso: "Flyer de evento 16:9 — la composición que se usa hoy. Se genera con `python3 flyer.py`."
+    anatomia:
+      columna_izquierda: "de 0 al 49% del ancho, sobre blanco: logo · titular de DOS COLORES (`--antetitulo` EN AZUL, `--titulo` en ink) · regla · bajada (ink) · fila de píldoras · logos de aliados"
+      silueta: "La forma azul de la derecha es EL RAYO DEL ISOTIPO, gigante y a sangre: la misma silueta que el diseñador dibujó en la página 14 de su .ai y usó en las tarjetas del IA Lab. Va a alto=1.320 · derecha=1.031 · arriba=-0.0926, en fracciones del lienzo (ver `piezas.silueta_rayo`). El rayo va en el SEGUNDO TONO (#0572DD) y el bloque de detrás en el azul de la marca (#0262E5), con la trama de puntos encima. ⚠️ Invertido el 13-ago-2026: del 2 al 13-ago era al contrario. ⚠️ Hasta el 2-ago-2026 esto era una curva en S inventada por mí, no una forma de la marca."
+      foto: "Va ENCIMA de la silueta y SIN recortar: en las piezas del diseñador el cuerpo se sale de la forma, y un canto recto le cortaba el brazo en seco. El generador avisa si la figura llega a la columna de texto. ⚠️ 13-ago-2026: en 16:9 el recorte NO va por defecto: entre comerse la cara (centro 0,45 → el rostro asoma 65 px) y montarse con el texto (0,55) no hay hueco. Existe --recorte-silueta, que avisa si el corte toca el rostro."
+      banner_expositor: "abajo a la derecha, sobre la foto, ancho 435"
+      barra_inferior: "48 px de alto: azul del 0 al 49%, ink del 49% al 100%"
+      titulo: "caja alta 36, interlínea 1.5×. Si el texto es largo, el generador BAJA el cuerpo hasta que el bloque no choque con las píldoras"
+      pildoras: "icono de 58 de alto, base en y=759. Si no caben, encogen todas por igual (mínimo 40)"
+      aliados: "altura fija 47, en y=917, separados 56"
+      titular: "El arranque va EN AZUL y el resto en ink, la misma regla que en los verticales (Piero, 2-ago-2026). Aquí el antetítulo ocupa su propia línea y el título va debajo —esa distribución es la del flyer de Cenntro y está aprobada—; en los verticales los dos colores van seguidos dentro de la misma frase. ⚠️ Hasta el 2-ago-2026 era al revés: antetítulo en ink y título en azul."
+  flyer-vertical:
+    w: 1080
+    h: 1920
+    lienzos:
+      historia: "1080x1920"
+      retrato: "1080x1350"
+      cuadrado: "1080x1080"
+    margen_x: 72
+    margen_y: 88
+    logo_ancho: 390
+    logo_pos: "arriba-izquierda"
+    generador: "flyer_vertical.py"
+    corte: 0.49
+    uso: "El mismo flyer de evento, en vertical. Se genera con `python3 flyer_vertical.py --formato historia|retrato|cuadrado`. Su composición está MEDIDA sobre las tarjetas reales del IA Lab en Finanzas (04 Marca/linkedin_ia_lab_finanzas/artes/), que son las que Piero dio por buenas. ⚠️ Sus nombres de formato NO son los lienzos genéricos `historia`/`post-retrato`/`post-cuadrado`: aquí son variantes de UNA pieza con anatomía propia; allí son lienzos en blanco con plantillas --claro/--azul/--guias. Conviven a propósito."
+    anatomia:
+      columna: "A la izquierda, sobre blanco: logo (0.361 del ancho) · titular · regla azul · bajada · filas de datos · wordmark de Enlata al pie. Todas las medidas verticales salen de fracciones de la BANDA de contenido, no del lienzo."
+      titular: "UN solo párrafo de DOS COLORES: `--antetitulo` es el arranque, EN AZUL, y `--titulo` sigue en ink dentro de la misma frase y con el mismo cuerpo. Así lo escribe el diseñador («GOBERNANZA CORPORATIVA y nivelación en…»). El 16:9 sigue la misma regla de color —azul primero, ink después—, sólo que allí el arranque va en su propia línea (Piero, 2-ago-2026)."
+      silueta: "El RAYO del isotipo, gigante, sangrando por arriba y por la derecha, en el SEGUNDO TONO (#0572DD), con el azul de la marca (#0262E5) detrás y la trama de puntos encima. ⚠️ Invertido el 13-ago-2026. Los tres números por formato están en el dict SIL del script. ⚠️ Hasta el 2-ago-2026 esto era la curva del sistema girada un cuarto de vuelta, con un panel azul abajo: una forma que no existe en la marca."
+      datos: "Una fila POR DATO: icono de 0.0537 del alto + dos líneas, sin píldora de fondo, separadas 0.0869. Antes iban en rejilla de dos columnas."
+      foto: "La foto va recortada CON la silueta, terminando en su curva de abajo, en RETRATO y CUADRADO — es lo que hacen las 9 piezas de el diseñador medidas el 13-ago-2026. En HISTORIA va encima y sin recortar (necesitaría el eje en 0,94 y ahí la figura se sale por el canto). ⚠️ EL ENCUADRE NO ES UNA CONSTANTE: se parte del 0,705 de la tarjeta y el generador empuja la figura a la derecha SÓLO lo justo para que el corte no toque el rostro, con tope en 0,88 — igual que ya corría la foto para no montarse con el texto. Un valor fijo estaba sobreajustado a una foto: con la de Piero (5,45 cabezas de alto, brazo extendido) el empuje sale 0,805; con la del caso 1 (1,65, un busto) sale 0,765, y fijarlo en 0,80 le sacaba el hombro por el canto derecho (139 px contra 0 con el encuadre base). Comprobado con Vision sobre el render: 0 % de rostro perdido en las dos. Se quita con --sin-recorte. LA CABEZA NUNCA SUBE AL TITULAR: el suelo de la coronilla es la línea de base del último renglón del titular (retrato 27,8 % · cuadrado 26,0 % · historia 30,4 % con un titular de 2-3 renglones). Es un suelo: si la regla del busto baja más la figura, manda esa. Decisión de Piero el 13-ago-2026, ver DECISIONES.md nº 13; depende del largo del titular, así que reescribirlo mueve el plano de la foto. ⚠️ FOTO DE BUSTO: si la foto tiene menos cabezas de alto que las que la composición enseña, su borde inferior queda a la vista cortado en recto. El generador lo resuelve solo BAJANDO la figura hasta que ese canto acabe detrás de la PLACA ANCHA del banner —no de su techo, que es sólo la pestaña: contra el techo asomaban 250 px— y comprobando que la barbilla no cruce el rótulo, porque el banner se dibuja encima de la foto. Con la foto del caso 1 la coronilla pasa de 0,106/0,120/0,300 a 0,483/0,407/0,428 y el canto suelto baja de 433-442 px de ancho a 5. Si NO hay banner no hay dónde esconderlo y entra el fundido inferior (0,60 alturas de cabeza), el mismo degradado de la trama: el rastro en la última franja baja de 315/312/485 a 21/23/32 sobre 765. Nunca se mete la cara en un círculo (decisión de Piero, 13-ago-2026)."
+      banner: "Abajo a la derecha, solapando la foto. Ancho 0.556 del lienzo. ⚠️ Va MÁS GRANDE que en la tarjeta del diseñador (0.289): a su tamaño el rótulo «EXPOSITOR» sale a 4,5 pt en un teléfono."
+      remate: "SÍ lleva barra al pie, azul del 0 al 49,8 % e ink hasta el final, como el 16:9 y como la tarjeta. La versión anterior no la llevaba porque la barra habría caído entera dentro del panel azul de abajo; ese panel ya no existe."
+      banda_segura: "En historia el CONTENIDO vive entre 269 y 1620 px (1351 px, casualmente el alto de retrato), así que las mismas fracciones dan la misma composición. Las medidas de cuerpo también salen de esa banda: si salieran del lienzo, el texto vendría dimensionado para 1920 px dentro de un hueco de 1351. La silueta y la barra sí sangran bajo la interfaz: son color."
+      titular_reparto: "El corte de línea cae DONDE CAMBIA EL COLOR si eso no cuesta un renglón más, que es como parte la tarjeta; después se equilibra lo que quede libre midiendo la diferencia entre la línea más larga y la más corta. Con eso no quedan palabras solas al final. El « | » fuerza el corte a mano, igual que en el resto del sistema. ⚠️ NO se usa el criterio de `piezas.equilibrar` («que la última línea lleve más palabras»): es para texto centrado y aquí parte la frase azul en dos."
+  certificado:
+    w: 841.89
+    h: 595.28
+    margen_x: 54
+    margen_y: 46
+    logo_ancho: 190
+    logo_pos: "arriba-izquierda"
+    generador: "certificado.py"
+    uso: "Certificado de participación, A4 horizontal en PUNTOS (lo que espera una imprenta). Se genera con `python3 certificado.py`, de uno en uno o por lote desde un CSV."
+    anatomia:
+      orden: "logo · folio · antetítulo CERTIFICADO DE PARTICIPACIÓN · «Se otorga a» · NOMBRE (el protagonista) · «por su participación en» · evento en azul · píldoras de fecha/duración/modalidad · firmas · co-marca · QR"
+      nombre: "caja alta 40, y baja a 22 si el nombre es largo. Es lo más grande de la pieza"
+      folio: "arriba a la derecha. Sale de SHA-256 de nombre+evento, así que es estable: el mismo nombre en el mismo evento da siempre el mismo folio"
+      firmas: "hasta 3, ancho 210 cada una. Si hay QR, el grupo se corre 58 a la izquierda"
+      salida: "SVG + PDF por persona, y con --unido un solo PDF con todos"
+  webinar:
+    w: 1920
+    h: 1080
+    margen_x: 96
+    margen_y: 72
+    logo_ancho: 380
+    logo_pos: "arriba-izquierda"
+    generador: "zoom.py"
+    uso: "Fondos virtuales y láminas de pantalla para Zoom, Meet y Teams. SIEMPRE en PNG: el SVG no lo aceptan. Se genera con `python3 zoom.py`."
+    anatomia:
+      fondo_virtual: "⚠️ el CENTRO va limpio: ahí se pone la persona. Todo lo de marca vive en los bordes — logo arriba a la izquierda, trama de puntos en dos esquinas, rayo tenue a la derecha, barra inferior de 44"
+      variantes_fondo: "claro · azul · una por cada comunidad (el lockup y el acento cambian al color de la comunidad)"
+      laminas: "comenzamos (con título, fecha y hora) · preguntas · gracias (con QR del grupo). Fondo azul, titular centrado con caja alta 86 que baja a 62 si no cabe"
+      rotulo_obs: "PNG 1920×1080 CON TRANSPARENCIA: sólo el banner del expositor, abajo a la izquierda, ancho 620. Se pone como capa en OBS / Ecamm / StreamYard"
+  carrusel:
+    w: 1080
+    h: 1350
+    margen_x: 72
+    margen_y: 74
+    logo_ancho: 220
+    logo_pos: "abajo-izquierda"
+    generador: "carrusel.py"
+    barra_h: 28
+    uso: "Carrusel de varias láminas. Se genera con `python3 carrusel.py` a partir de un guion de texto. Mismo lienzo que post-retrato, pero con contador y remate propios."
+    anatomia:
+      tipos: "portada · texto · dato · cita · cierre"
+      cromo: "rayo del isotipo tenue saliéndose por abajo a la derecha, trama de puntos en dos esquinas, lockup abajo a la izquierda, contador NN/NN abajo a la derecha, barra partida de 28"
+      anclaje: "⚠️ la portada se pega ABAJO (el titular cae donde entra el ojo); las láminas de contenido se pegan ARRIBA (si se centraran, el título saltaría de sitio al pasar de una a otra); dato, cita y cierre van centradas"
+      ajuste: "si no cabe, el bloque entero encoge por igual hasta el 52%; en los textos centrados el reparto de líneas se equilibra para que la última no quede con una palabra sola"
+      salida: "PNG por lámina (Instagram y Facebook) + PDF unido (LinkedIn, como «documento») + _contacto.png para revisar el orden"
+  presentacion:
+    w: 1920
+    h: 1080
+    margen_x: 120
+    margen_y: 100
+    logo_ancho: 300
+    logo_pos: "abajo-izquierda"
+    generador: "presentacion.py"
+    barra_h: 36
+    uso: "Presentación 16:9. Dos salidas: plantilla EDITABLE .pptx (`presentacion.py pptx`) y deck renderizado exacto en SVG+PDF desde un guion (`presentacion.py deck`)."
+    anatomia:
+      tipos: "SIN foto: portada · seccion · texto · dos-columnas · dato · cita · cierre.  CON foto: foto (a sangre con velo) · foto-texto (media y media) · ponente · galeria."
+      limite_contenido: 913
+      pptx: "⚠️ el .pptx se ve con la tipografía de la marca SÓLO si Archivo está instalada; si no, cae en la del sistema. El deck renderizado no depende de nada porque va a trazo."
+      pdf: "se saca a 960 pt de ancho = 13,33 × 7,5 pulgadas, la medida estándar de una lámina 16:9: así se importa a Keynote o PowerPoint sin escalar"
+      foto: "La regla de marca dice que el texto no tapa caras, y aquí se COMPRUEBA: Vision devuelve todas las cajas de cara (`encuadre.caras`) y el generador elige entre izquierda / derecha / abajo / arriba la primera zona que no pisa ninguna. Si no encuentra caras lo dice, porque entonces la regla no se está comprobando. El velo es el degradado de `fotografia.velo`, con MESETA: plano al 84-90 % en toda la franja del texto y sólo después se funde. Sin meseta el velo llegaba al 25 % justo donde cae la primera línea del titular."
+      ponente: "Es la composición del flyer dentro del deck: la silueta del rayo a la derecha y el nombre a la izquierda. Si la foto es un RECORTE con alfa va suelta encima de la silueta; si es una foto normal se recorta CON la silueta."
+  postevento:
+    w: 1080
+    h: 1350
+    margen_x: 72
+    margen_y: 74
+    logo_ancho: 220
+    logo_pos: "abajo-izquierda"
+    generador: "postevento.py"
+    barra_h: 28
+    uso: "Recap del día siguiente: gracias, las cifras del evento y qué viene. Se genera con `python3 postevento.py` y sale en tres lienzos de una vez: retrato 1080x1350, historia 1080x1920 y og 1200x630."
+    anatomia:
+      orden: "antetitulo en cian - nombre del evento - fecha - rejilla de cifras - frase con su comilla - linea de que viene - lockup"
+      cifras: "hasta 4, en rejilla de 2 columnas (1 sola sale enorme). ⚠️ TODAS al mismo cuerpo, el mayor que deje caber la mas ancha en su celda: con cuerpos distintos la rejilla parece descuadrada"
+      foto: "⚠️ VA EN FRANJA, NUNCA DE FONDO. Regla permanente de Piero: el texto no tapa rostros. La franja ocupa el 42% del alto (30% en historia) y se difumina al azul; todo el texto vive sobre azul macizo. En og la foto va a la derecha con degradado horizontal."
+      remate: "⚠️ la barra va BLANCO -> CIAN, no blanco -> ink: sobre azul el ink da 2,60:1, el par que prohibe DESIGN.md 1.2, y esa mitad desaparecia. Mismo cambio aplicado a carrusel.py, presentacion.py y zoom.py."
+      zona_segura_historia: "269 arriba y 400 abajo (contenido solo entre y=269 y y=1520), que es el peor caso entre Stories y WhatsApp. ⚠️ NO coincide con el 260/320 de formatos.historia: hay que unificarlo."
+      comarca: "con --comarca el pie lleva el lockup Enlata x IAvanza en vez de solo IAvanza"
+  firma-correo:
+    w: 420
+    h: 120
+    margen_x: 16
+    margen_y: 14
+    logo_ancho: 150
+    logo_pos: "izquierda"
+    generador: "firma.py"
+    uso: "Firma de correo, con la marca de ENLATA (no IAvanza). Es HTML, no SVG. Se genera con `python3 firma.py`. Medidas aproximadas: el correo no tiene lienzo fijo."
+    anatomia:
+      marca: "ENLATA, no IAvanza: la firma es institucional. Con --comarca sale el lockup Enlata x IAvanza."
+      logo: "la construccion LATA (letras blancas sobre pastilla indigo). Es la que sirve el sitio y la unica que aguanta el modo oscuro, porque la marca lleva su propio fondo. La construccion PLANA (letras negras) se borraria con la inversion. Las dos son oficiales y nadie escribio la jerarquia."
+      colores: "indigo #3F1FDB para logo, regla y enlaces - magenta #E500DA SOLO como superficie en la barra de remate - ink #000000 texto - #6B6B75 texto secundario. ⚠️ para texto pequeno en magenta hay que usar #B800AF: el #E500DA no pasa contraste."
+      tipografia: "Poppins con fallback a Segoe UI / system-ui / Arial. En correo no se pueden cargar fuentes web de forma fiable."
+      excepcion_trazo: "⚠️ ES LA UNICA PIEZA DEL SISTEMA CON TEXTO DE VERDAD, NO CONVERTIDO A TRAZO. En un correo el texto tiene que poder copiarse, pulsarse y escalar. Excepcion deliberada a DESIGN.md 4.3."
+      imagenes: "⚠️ Gmail NO renderiza base64 (verificado en el JSON crudo de caniemail: n en las 4 plataformas de Gmail, re-testeado 2024-05) ni acepta SVG. La imagen tiene que estar ALOJADA. Por defecto en www.enlata.do (con www: el apex esta detras de Cloudflare Access). Se exporta al doble de tamano para retina."
+      maquetacion: "tablas con CSS en linea. Outlook de escritorio en Windows dibuja con el motor de Word y no entiende flex ni grid; Gmail descarta la etiqueta style."
+      modo_oscuro: "la firma lleva su propio bgcolor blanco: sin el, el texto ink queda ilegible cuando el cliente atenua el lienzo."
+      salidas: "firma.html (recomendada, imagen alojada) - firma-sin-imagenes.html (a prueba de todo, sin subir nada) - firma-incrustada.html (base64: Apple Mail y Outlook si, Gmail NO) - firma.txt - subir/ con el PNG - COMO-INSTALAR.md - _previsualizacion.html"
+      auditoria: "⚠️ `build.py verificar` NO la audita: solo recorre *.svg. Los colores de esta pieza son de Enlata, que no esta en la paleta de IAvanza, asi que tampoco pasaria."
+iconografia:
+  _nota: "38 iconos de trazo, dibujados con la misma regla que los tres del diseñador. Caja de 100×100; el dibujo vive entre 10 y 90, y el trazo es 0.077 × esa altura dibujada. Con el trazo centrado la TINTA llega a medio trazo más (6.9-93.1) y ése es el límite que comprueba build.py en cada corrida: un icono que se pasa se ve más grande que sus vecinos en la misma fila."
+  _canales: "whatsapp, linkedin, instagram y youtube son MARCA AJENA. Están dibujados con nuestra regla de trazo para que un pie de pieza o una firma no mezcle estilos. Donde la plataforma exija su glifo oficial —una insignia, un botón suyo— va el glifo oficial, no éste."
+  _no_estan: "Decidido el 2-ago-2026, con el motivo: micrófono (ya está `ponente`, que ES un micrófono) · trofeo (ya está `certificado`, que es una medalla) · portátil suelto (se pisa con `modalidad`) · flechas arriba/abajo/izquierda (se giran: `transform=\"rotate(90 50 50)\"` sobre `flecha`) · iconos de interfaz (cerrar, buscar, menú, más): ninguna pieza del sistema es una interfaz."
+  viewBox:
+    - 100
+    - 100
+  area_dibujo:
+    - 10
+    - 90
+  grosor: 6.2
+  remates: "round"
+  uniones: "round"
+  relleno: "none"
+  color: "primario"
+fotografia:
+  _nota: "PROPUESTA mía, no viene del diseñador. Ver DECISIONES.md."
+  regla: "Foto real de la comunidad, nunca imagen generada por IA ni banco de imágenes genérico."
+  velo: "Cuando va texto encima: azul PRIMARIO al 72 % en multiply, o un degradado del primario del 0 % en el borde opuesto al 88 % en el borde del texto. En presentacion.py el degradado va con meseta: ver formatos.presentacion.anatomia.foto."
+  recorte: "Las caras nunca se tapan con texto ni con el logo, y NUNCA se encierran en un círculo ni en ninguna otra forma que no sea de la marca: la marca es el rayo. Decisión de Piero el 13-ago-2026, ver DECISIONES.md nº 12. Un retrato que no da el plano se baja hasta esconder su canto detrás del banner, o se funde en el azul."
+  banco: "enlata.do/assets/img/galeria/full/NNN.jpg para material de Enlata; para IAvanza, las fotos de los eventos de la comunidad."
+co_marca:
+  _nota: "DEDUCIDO de piezas anteriores, no escrito por nadie. Ver DECISIONES.md."
+  orden: "Enlata primero, IAvanza después, separados por una línea vertical. Enlata es la fundación; IAvanza es la comunidad."
+  proporcion: "Los dos wordmarks se igualan por ALTURA DE CAJA ALTA, no por alto total ni por ancho."
+  separador:
+    grosor_x_alto_caja: 0.06
+    aire_a_cada_lado_x_alto_caja: 0.55
+    color: "borde"
+  tipografia: "Cada marca conserva la suya: Enlata en Anton, IAvanza en Archivo. No se re-tipografía ninguna."
+  fondo: "Sobre claro, cada una en su color. Sobre oscuro o sobre foto, las dos en blanco."
+espaciado:
+  _nota: "Escala de 4 px. Úsala para maquetación de piezas y web; no aplica a los componentes heredados del .ai, que traen su propia métrica."
+  1: 4
+  2: 8
+  3: 12
+  4: 16
+  5: 24
+  6: 32
+  7: 48
+  8: 64
+  9: 96
+  10: 128
+video:
+  _nota: "Enlaza con 01 Video/iavanza-webinar/config/video-standard.yaml y con la skill enlata-iavanza-reels. ⚠️ 2-ago-2026: se comprobó que NINGUNO de los dos lee estos números —video-standard.yaml no declara zona segura, sus `zones` son umbrales de calidad—, así que el enlace era nominal. El único consumidor real es build.py, para centrar la marca de agua."
+  lienzo_vertical:
+    - 1080
+    - 1920
+  zona_segura_arriba_px: 269
+  zona_segura_abajo_px: 400
+  subtitulo_color: "#FFFFFF"
+  subtitulo_contorno: "#000000"
+  marca_agua: "overlays/watermark-1080x1920.png"
+  endcard: "overlays/endcard-1080x1920.png"
+  endcard_fondo: "primario"
+  endcard_cta: "ÚNETE A LA COMUNIDAD"
+  _zona_segura: "Sale de `zona_segura.vertical_1080x1920`. NO editar aquí."
+accesibilidad:
+  _nota: "Ratios WCAG calculados el 1-ago-2026. AA texto normal = 4.5:1; AA texto grande (≥24 px o ≥19 px negrita) = 3:1; AAA = 7:1."
+  pares:
+    -
+      frente: "#0572DD"
+      fondo: "#FFFFFF"
+      ratio: 4.71
+      veredicto: "AA normal (justo). No llega a AAA."
+    -
+      frente: "#0262E5"
+      fondo: "#FFFFFF"
+      ratio: 5.41
+      veredicto: "AA normal."
+    -
+      frente: "#FFFFFF"
+      fondo: "#0572DD"
+      ratio: 4.71
+      veredicto: "AA normal."
+    -
+      frente: "#FFFFFF"
+      fondo: "#0262E5"
+      ratio: 5.41
+      veredicto: "AA normal."
+    -
+      frente: "#353535"
+      fondo: "#FFFFFF"
+      ratio: 12.27
+      veredicto: "AAA."
+    -
+      frente: "#3F566D"
+      fondo: "#FFFFFF"
+      ratio: 7.6
+      veredicto: "AAA."
+    -
+      frente: "#71DFE2"
+      fondo: "#FFFFFF"
+      ratio: 1.57
+      veredicto: "PROHIBIDO como texto. Sólo relleno."
+    -
+      frente: "#71DFE2"
+      fondo: "#353535"
+      ratio: 7.8
+      veredicto: "AAA sobre oscuro."
+    -
+      frente: "#353535"
+      fondo: "#E8EFEF"
+      ratio: 10.53
+      veredicto: "AAA."
+    -
+      frente: "#0572DD"
+      fondo: "#353535"
+      ratio: 2.6
+      veredicto: "PROHIBIDO. Nunca azul sobre ink."
+auditoria:
+  _nota: "La auditoría de buen uso de marca corre SOLA: cada generador llama a auditoria.desde_generador() al terminar. Se implementa en auditoria.py y se documenta en la sección «La auditoría de marca» de DESIGN.md."
+  capa_1_reglas_duras: "Python, siempre, exactas y gratis: color · color-retirado · contraste · trazo · tipografia · arte-retirado · logo · zona-segura · correo · modo-oscuro."
+  capa_2_revision_visual:
+    modelo: "claude-haiku-4-5-20251001"
+    por_que_un_modelo_pequeno: "Mira lo que no se puede medir con un regex: logo cortado o deformado, texto encima de una cara, elementos que se pisan, algo que no se lee, falta de aire alrededor del logo, jerarquía confusa. Es una lista cerrada de 6 reglas y devuelve JSON."
+    como_se_enciende: "El script busca solo: primero el CLI de Claude Code en el PATH (npm i -g @anthropic-ai/claude-code), después la variable ANTHROPIC_API_KEY. Si no hay ninguna, avisa en una línea y sigue con la capa 1."
+    cache: "Por hash SHA-256 del PNG, en _derivados/.auditoria-cache.json. La misma pieza sin cambios no se vuelve a mandar."
+    nunca_bloquea: "⚠️ Es AVISO. No detiene el build ni devuelve error. Va envuelta en try/except: una auditoría que rompa la generación de la pieza es peor que no tenerla."
+  apagar:
+    IAVANZA_SIN_MODELO: "sólo reglas duras. Lo que hace falta en lotes grandes."
+    IAVANZA_SIN_AUDITORIA: "ninguna capa."
+  lotes: "En un lote de certificados se audita UNO: la maqueta es idéntica en todos y sólo cambia el nombre."
+  excepciones_declaradas: "Las piezas que rompen una regla a propósito están listadas en EXCEPCIONES dentro de auditoria.py, con el motivo: las plantillas genéricas llevan <text> para editarse a mano, las hojas de guías llevan el magenta delator y enseñan la caja del logo en vez del logo, y la firma de correo usa los colores de Enlata."
+  limite_conocido: "El contraste sólo se comprueba en franjas a todo lo ancho: de un color suelto no se sabe sobre qué superficie se pinta. Es a propósito — una auditoría con falsos positivos deja de leerse."
+tono:
+  _decision: "«IAvanza es Semiformal y directo» — Piero, 2-ago-2026. Las dos palabras son suyas; las reglas de abajo son mi lectura de ellas contra las piezas que ya existen (campaña del IA Lab en Finanzas, publicaciones de la comunidad). Si alguna regla no es lo que quiso decir, se cambia esta entrada y se corrige el DESIGN.md."
+  trato: "TÚ. Nunca «usted» ni «ustedes». El botón habla en primera persona del que lo pulsa: «Reservar mi lugar», no «Reserve su lugar»."
+  frase: "Corta. Un punto donde caben tres comas. Si una frase necesita dos subordinadas, son dos frases."
+  verbos: "Presente e imperativo. «Automatiza conciliaciones», no «podrás automatizar». Nada de futuro ni de condicional: el condicional es lo que usa quien no está seguro."
+  orden: "Primero el beneficio, después la herramienta. «Menos trabajo manual. Más control. Más decisiones» y sólo entonces «con IA»."
+  semiformal: "Ni acartonado ni colega. Se puede decir «lo que nadie te cuenta»; no se puede decir «brutal», «tremendo» ni «vamo' a ver». La prueba: ¿lo diría un facilitador delante de un gerente de finanzas al que acaba de conocer?"
+  prohibido:
+    - "superlativos y palabras de relleno: revolucionario, disruptivo, increíble, único, líder, innovador"
+    - "una frase de CUERPO entera en mayúsculas. El titular de un flyer sí va en caja alta, como lo hace el diseñador; la bajada, el cuerpo y los pies, nunca. Y las mayúsculas no son énfasis: para eso está el color"
+    - "anglicismos con equivalente: insight → hallazgo, engagement → participación. Se quedan los que la audiencia usa a diario: forecasting, dashboard, prompt"
+    - "la palabra «IA» de adorno: si la pieza no dice QUÉ hace la IA, se quita"
+    - "emojis dentro de la pieza gráfica. En el texto del post, uno como mucho"
+    - "signos de admiración dobles y puntos suspensivos de suspense"
+  dinero: "⚠️ REGLA PERMANENTE DE PIERO: no se mencionan cifras de dinero recaudado ni capital semilla en ninguna pieza ni en ningún post. El precio de un producto sí se dice; el dinero que ha pasado por la comunidad, no."
+  numeros: "Concretos y verificables, no adjetivos: «cuatro sesiones de dos horas», no «un programa completo». Si el número no se puede sostener, no se pone."
+  avisos: "Los mensajes de error y los avisos de los generadores dicen QUÉ pasó y QUÉ hacer, en ese orden, sin disculparse. Es el mismo tono: directo."
+  ejemplos:
+    - "NO «¡Descubre el increíble poder de la IA en tus finanzas!» → SÍ «Automatiza conciliaciones y agiliza el cierre mensual»"
+    - "NO «Los participantes podrán adquirir conocimientos sobre gobernanza» → SÍ «Marcos de gobernanza y fundamentos de IA para finanzas»"
+    - "NO «Reserve su cupo ahora mismo» → SÍ «Reservar mi lugar»"
+    - "NO «Somos la comunidad de IA líder de RD» → SÍ «Más de mil personas aprendiendo a usar IA en su trabajo»"
+zona_segura:
+  _nota: "⭐ LA ÚNICA declaración de la zona segura. Antes vivía en CINCO sitios con TRES valores distintos (formatos.historia 260/320 · video 260/320 · flyer_vertical 269/300 · postevento 269/400 · auditoria.py 269/400 cableado), y el generador era MÁS PERMISIVO que el auditor: el flyer de historia dejaba contenido hasta y=1620 y la auditoría lo prohíbe por debajo de y=1520. Medido el 2-ago-2026 sobre el flyer real: el contenido más bajo caía en y=1521, un píxel dentro de la banda prohibida. Lo leen flyer_vertical.py, postevento.py, auditoria.py y build.py; nadie más lo declara."
+  vertical_1080x1920:
+    arriba: 269
+    abajo: 400
+    origen: "Peor caso entre la interfaz de Instagram Stories (14 % del alto = 269 px arriba) y los estados de WhatsApp (hasta 400 px abajo). Se toma el peor caso de cada borde, no el de una plataforma: una historia se sube a las dos."
+    aplica_a: "CONTENIDO: texto, logos, iconos, banners, fotos con información. El COLOR —la silueta, los fondos, la barra de remate— SÍ puede sangrar por debajo de la interfaz."
+    _por_que_el_mas_estricto: "De los tres valores que había se unificó en el más estricto (269/400), que además es el que la auditoría ya exigía: así nada de lo que hoy pasa empieza a fallar, y el generador no puede volver a colocar contenido donde el auditor lo prohíbe. La consecuencia es que en historia la banda útil baja de 1351 a 1251 px y la composición se reescala."

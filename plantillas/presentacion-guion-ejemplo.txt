@@ -1,0 +1,43 @@
+# Guion de ejemplo de una presentación de IAvanza.
+# Sin foto: portada · seccion · texto · dos-columnas · dato · cita · cierre
+# Con foto: foto · foto-texto · ponente · galeria   (ver guion.py; la ruta va en «foto:»)
+
+:: portada
+antetitulo: WEBINAR IAVANZA
+titulo: Finanzas para emprender
+bajada: Cómo leer tus números antes de pedir prestado
+autor: Nombre Apellido
+fecha: 6 de agosto de 2026
+
+:: seccion
+numero: 01
+titulo: De dónde partimos
+cuerpo: Tres datos para entender por qué esto importa.
+
+:: dato
+numero: 82%
+titulo: de los negocios que cierran no lo hacen por falta de ventas
+cuerpo: Lo hacen por flujo de caja.
+
+:: texto
+titulo: Lo que sí puedes controlar
+cuerpo: No controlas cuándo te pagan, pero sí cuándo te comprometes a pagar.
+- Pon fecha de cobro a cada factura
+- Separa la caja del negocio de la tuya
+- Mira el saldo una vez por semana, no una vez al mes
+
+:: dos-columnas
+titulo: Antes y después
+rotulo_izq: SIN CONTROL DE CAJA
+izquierda: Vendes, cobras cuando se puede y descubres el problema el día de la nómina.
+rotulo_der: CON CONTROL DE CAJA
+derecha: Sabes con dos semanas de antelación si te va a faltar, y te da tiempo a moverte.
+
+:: cita
+cita: El crédito no es dinero gratis: es dinero con fecha.
+autor: Nombre Apellido, Cargo
+
+:: cierre
+titulo: ¡GRACIAS!
+cuerpo: Sigue la conversación en la comunidad
+cta: nas.com/iavanza-do

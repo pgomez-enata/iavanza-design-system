@@ -1,0 +1,40 @@
+# Guion de ejemplo de IAvanza. Cambia los textos y vuelve a correr el generador.
+# Cada lámina empieza con «:: tipo». Los tipos que entiende el carrusel son:
+#   portada · texto · dato · cita · rejilla · cierre
+# La presentación entiende además: seccion · dos-columnas
+
+:: portada
+antetitulo: FINANZAS PARA EMPRENDER
+titulo: Cinco errores al pedir un préstamo
+bajada: Lo que salió en el webinar del 6 de agosto
+
+:: dato
+numero: 82%
+titulo: de los negocios que cierran no lo hacen por falta de ventas
+cuerpo: Lo hacen por flujo de caja: no tener el dinero el día que toca pagar.
+
+:: texto
+numero: 01
+titulo: Confundir ventas con caja
+cuerpo: Vender mucho y cobrar a noventa días te deja sin dinero para la nómina. La venta es una promesa; la caja es lo que tienes hoy.
+- Ponle fecha de cobro a cada factura
+- Cobra antes de crecer
+
+:: texto
+numero: 02
+titulo: Pedir sin saber para qué
+cuerpo: Un préstamo para tapar un hueco vuelve a abrir el hueco. Un préstamo para una máquina que produce más, se paga solo.
+
+:: cita
+cita: El crédito no es dinero gratis: es dinero con fecha.
+autor: Nombre Apellido, Cargo
+
+# Esta lámina no lleva contenido: se dibuja sola con las comunidades de tokens.json.
+:: rejilla
+titulo: Trece comunidades
+cuerpo: Entra a las que te sirvan. Puedes estar en las que quieras, y salir de las que no.
+
+:: cierre
+titulo: ¿Te sirvió?
+cuerpo: Guárdalo y compártelo con quien lo necesite.
+cta: nas.com/iavanza-do

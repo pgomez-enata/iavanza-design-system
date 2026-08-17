@@ -1,0 +1,54 @@
+Licencia del sistema de diseño IAvanza
+======================================
+
+Este repositorio contiene DOS cosas con licencias distintas. Lee las dos.
+
+
+1 · EL CÓDIGO Y LA DOCUMENTACIÓN — MIT
+--------------------------------------
+
+Copyright (c) 2026 Fundación Enlata
+
+Se concede permiso, libre de cargo, a cualquier persona que obtenga una copia de este
+software y de los archivos de documentación asociados (los ".py", ".md", ".json", ".css",
+".yaml" y ".txt" de este repositorio), para usarlos sin restricción, incluyendo sin
+limitación los derechos de usar, copiar, modificar, fusionar, publicar, distribuir,
+sublicenciar y/o vender copias, y a permitir a las personas a quienes se les proporcione
+hacer lo mismo, con las siguientes condiciones:
+
+El aviso de copyright anterior y este aviso de permiso se incluirán en todas las copias o
+partes sustanciales del software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA,
+INCLUYENDO PERO NO LIMITÁNDOSE A LAS GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN
+PROPÓSITO PARTICULAR Y NO INFRACCIÓN. EN NINGÚN CASO LOS AUTORES O TITULARES DEL COPYRIGHT
+SERÁN RESPONSABLES DE NINGUNA RECLAMACIÓN, DAÑO U OTRA RESPONSABILIDAD.
+
+
+2 · LA MARCA — TODOS LOS DERECHOS RESERVADOS
+--------------------------------------------
+
+⚠️ Los logotipos, isotipos, lockups y nombres de "Enlata", "Fundación Enlata", "IAvanza" y
+de sus comunidades —todo lo que está en `logo/`, `co-marca/` y `overlays/`— NO están
+cubiertos por la licencia MIT de arriba. Son marcas de la Fundación Enlata y se publican
+aquí únicamente para que el sistema funcione y se pueda auditar.
+
+NO se concede permiso para:
+
+  · usar estos logotipos en material propio, ni impreso ni digital;
+  · producir piezas que parezcan emitidas por la Fundación Enlata o por IAvanza;
+  · usar las marcas en productos, servicios, eventos o comunicaciones de terceros;
+  · registrar estas marcas o cualquier variante en ninguna jurisdicción.
+
+Si quieres usar el sistema para tu propia organización: cambia `tokens/tokens.json` y
+sustituye el contenido de `logo/` por tu marca. Todo el motor está pensado para eso.
+
+Para pedir permiso de uso de la marca, escribe a la Fundación Enlata.
+
+
+3 · LAS TIPOGRAFÍAS — SIL Open Font License 1.1
+-----------------------------------------------
+
+`fuentes/` contiene Archivo y Poppins, ambas bajo SIL Open Font License 1.1. Sus licencias
+completas viajan al lado, en `fuentes/OFL-Archivo.txt` y `fuentes/OFL-Poppins.txt`. La OFL
+permite redistribuirlas siempre que la licencia se incluya, que es el caso.

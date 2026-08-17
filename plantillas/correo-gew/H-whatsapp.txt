@@ -1,0 +1,5 @@
+Recibimos tu actividad *{{NOMBRE_ACTIVIDAD}}* para GEW 2026 ✅
+Te llegó copia por correo. Te notificamos el resultado antes del *{{FECHA_NOTIFICACION}}*.
+Ojo: estar inscrito no es estar dentro todavía. Tenemos tope de eventos por día y preferimos avisarte a tiempo.
+Si te falta algo (salón, ponente, plataforma), dilo por aquí. Puede que alguien en la mesa ya lo tenga.
+Y ve armando tus materiales: los pedimos 21 días antes. 🚀
